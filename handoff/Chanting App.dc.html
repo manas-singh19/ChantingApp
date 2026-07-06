@@ -1,0 +1,1159 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet data-dc-atomics>
+<meta name="design_doc_mode" content="canvas">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Albert+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#EFEBE3;font-family:"Albert Sans",system-ui,sans-serif}
+.dv-turn{padding:40px 44px 32px;scroll-margin-top:16px}
+.dv-thd{display:flex;align-items:baseline;gap:10px;margin:0 0 20px}
+.dv-tid{font:600 10px ui-monospace,Menlo,monospace;padding:3px 7px;background:#1a1a1a;color:#fff;border-radius:4px;text-decoration:none}
+.dv-tname{font:600 13px/1.2 system-ui,sans-serif;color:#1a1a1a}
+.dv-opts{display:flex;flex-wrap:wrap;gap:36px;align-items:flex-start;margin-bottom:36px}
+.dv-opt{flex:none;display:flex;flex-direction:column;gap:10px;scroll-margin-top:16px}
+.dv-oid{font:600 10.5px ui-monospace,Menlo,monospace;padding:3px 7px;background:rgba(0,0,0,.08);color:#1a1a1a;border-radius:5px;text-decoration:none}
+.dv-olabel{display:flex;align-items:baseline;gap:8px;font:400 11px/1.3 system-ui,sans-serif;color:rgba(0,0,0,.55)}
+.dv-group{font:600 11px/1 ui-monospace,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase;color:rgba(0,0,0,.4);margin:0 0 14px}
+.dv-opt:target .dv-oid{background:#C2571B;color:#fff}
+.dv-next{margin:10px 0 0;font:12px/1.5 system-ui,sans-serif;color:rgba(0,0,0,.5)}
+</style>
+</helmet>
+
+<section class="dv-turn" id="flow">
+<div class="dv-thd"><a class="dv-tid" href="#flow">FLOW</a><span class="dv-tname">chanting — screens arranged in user-flow order</span></div>
+<p class="dv-group">1 · Onboarding</p>
+<div class="dv-opts">
+<!-- ══════════ 1a LOGIN ══════════ -->
+<div class="dv-opt" id="1a"><div class="dv-olabel"><a class="dv-oid" href="#1a">1a</a>Login</div>
+<x-import component-from-global-scope="IOSDevice" from="./ios-frame.jsx" hint-size="402px,874px">
+  <div data-screen-label="Login" style="position:relative;height:100%;background:#F7F4EE;display:flex;flex-direction:column;padding:120px 28px 48px;box-sizing:border-box">
+    <div style="display:flex;flex-direction:column;gap:10px;align-items:flex-start">
+      <div style="width:52px;height:52px;border-radius:16px;background:#1A1714;color:#F7F4EE;display:flex;align-items:center;justify-content:center;font-family:'Instrument Serif',serif;font-size:30px">ॐ</div>
+      <div style="font-family:'Instrument Serif',serif;font-size:44px;line-height:1.05;color:#1A1714;margin-top:14px">chanting</div>
+      <div style="font-size:15px;color:#8A8377;line-height:1.5">A quiet place to count your practice.</div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:12px;margin-top:52px">
+      <div style="display:flex;flex-direction:column;gap:6px">
+        <label style="font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#8A8377">Email</label>
+        <div style="height:52px;border-radius:14px;background:#FFFFFF;border:1px solid #E4DED2;display:flex;align-items:center;padding:0 16px;font-size:16px;color:#1A1714">arjun@example.com</div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:6px">
+        <label style="font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#8A8377">Password</label>
+        <div style="height:52px;border-radius:14px;background:#FFFFFF;border:1px solid #E4DED2;display:flex;align-items:center;justify-content:space-between;padding:0 16px;font-size:16px;color:#1A1714"><span style="letter-spacing:3px">••••••••</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8A8377" stroke-width="1.6"><path d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12Z"></path><circle cx="12" cy="12" r="2.7"></circle></svg>
+        </div>
+      </div>
+      <a href="#1c" style="align-self:flex-end;font-size:14px;font-weight:500;color:#C2571B;text-decoration:none;margin-top:2px">Forgot password?</a>
+      <div style="height:54px;border-radius:16px;background:#1A1714;color:#F7F4EE;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:600;margin-top:16px">Sign in</div>
+    </div>
+    <div style="margin-top:auto;text-align:center;font-size:14px;color:#8A8377">New here? <a href="#1b" style="color:#C2571B;font-weight:600;text-decoration:none">Create an account</a></div>
+  </div>
+</x-import>
+</div>
+<div style="align-self:center;font-size:22px;color:rgba(0,0,0,.28);padding:0 2px">→</div>
+<!-- ══════════ 1b SIGN UP ══════════ -->
+<div class="dv-opt" id="1b"><div class="dv-olabel"><a class="dv-oid" href="#1b">1b</a>Sign up</div>
+<x-import component-from-global-scope="IOSDevice" from="./ios-frame.jsx" hint-size="402px,874px">
+  <div data-screen-label="Sign up" style="position:relative;height:100%;background:#F7F4EE;display:flex;flex-direction:column;padding:84px 28px 48px;box-sizing:border-box">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1A1714" stroke-width="2" style="margin-bottom:26px"><path d="M15 4 7 12l8 8"></path></svg>
+    <div style="font-family:'Instrument Serif',serif;font-size:36px;color:#1A1714">Create account</div>
+    <div style="font-size:15px;color:#8A8377;margin-top:8px;line-height:1.5">Your counts and streaks, saved everywhere.</div>
+    <div style="display:flex;flex-direction:column;gap:12px;margin-top:36px">
+      <div style="display:flex;flex-direction:column;gap:6px">
+        <label style="font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#8A8377">Full name</label>
+        <div style="height:52px;border-radius:14px;background:#FFFFFF;border:1px solid #E4DED2;display:flex;align-items:center;padding:0 16px;font-size:16px;color:#1A1714">Arjun Sharma</div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:6px">
+        <label style="font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#8A8377">Email</label>
+        <div style="height:52px;border-radius:14px;background:#FFFFFF;border:1px solid #E4DED2;display:flex;align-items:center;padding:0 16px;font-size:16px;color:#1A1714">arjun@example.com</div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:6px">
+        <label style="font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#8A8377">Password</label>
+        <div style="height:52px;border-radius:14px;background:#FFFFFF;border:2px solid #1A1714;display:flex;align-items:center;padding:0 15px;font-size:16px;color:#1A1714;letter-spacing:3px">••••••</div>
+        <div style="font-size:12.5px;color:#8A8377">At least 8 characters</div>
+      </div>
+      <div style="height:54px;border-radius:16px;background:#1A1714;color:#F7F4EE;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:600;margin-top:16px">Create account</div>
+    </div>
+    <div style="margin-top:auto;text-align:center;font-size:14px;color:#8A8377">Already have an account? <a href="#1a" style="color:#C2571B;font-weight:600;text-decoration:none">Sign in</a></div>
+  </div>
+</x-import>
+</div>
+</div>
+<p class="dv-next" style="margin:-18px 0 30px">Branch from <a class="dv-oid" href="#1a">1a</a> “Forgot password?” ↓</p>
+<p class="dv-group"></p>
+<div class="dv-opts">
+<!-- ══════════ 1c FORGOT PASSWORD ══════════ -->
+<div class="dv-opt" id="1c"><div class="dv-olabel"><a class="dv-oid" href="#1c">1c</a>Forgot password</div>
+<x-import component-from-global-scope="IOSDevice" from="./ios-frame.jsx" hint-size="402px,874px">
+  <div data-screen-label="Forgot password" style="position:relative;height:100%;background:#F7F4EE;display:flex;flex-direction:column;padding:84px 28px 48px;box-sizing:border-box">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1A1714" stroke-width="2" style="margin-bottom:26px"><path d="M15 4 7 12l8 8"></path></svg>
+    <div style="font-family:'Instrument Serif',serif;font-size:36px;color:#1A1714">Reset password</div>
+    <div style="font-size:15px;color:#8A8377;margin-top:8px;line-height:1.5">Enter your email and we&rsquo;ll send you a link to set a new password.</div>
+    <div style="display:flex;flex-direction:column;gap:12px;margin-top:36px">
+      <div style="display:flex;flex-direction:column;gap:6px">
+        <label style="font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#8A8377">Email</label>
+        <div style="height:52px;border-radius:14px;background:#FFFFFF;border:2px solid #1A1714;display:flex;align-items:center;padding:0 15px;font-size:16px;color:#1A1714">arjun@example.com</div>
+      </div>
+      <div style="height:54px;border-radius:16px;background:#1A1714;color:#F7F4EE;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:600;margin-top:16px">Send reset link</div>
+    </div>
+    <div style="margin-top:28px;display:flex;gap:12px;align-items:flex-start;background:#F3E9DB;border-radius:14px;padding:14px 16px">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C2571B" stroke-width="1.8" style="flex:none;margin-top:1px"><rect x="3" y="5" width="18" height="14" rx="3"></rect><path d="m3.5 7 8.5 6 8.5-6"></path></svg>
+      <div style="font-size:13.5px;color:#6E6558;line-height:1.5">The link expires in 30 minutes. Check spam if it doesn&rsquo;t arrive within a minute or two.</div>
+    </div>
+  </div>
+</x-import>
+</div>
+</div>
+<p class="dv-group">1b · First launch — set up your practice (after sign up)</p>
+<div class="dv-opts">
+<!-- ══════════ 4a FIRST-LAUNCH SETUP ══════════ -->
+<div class="dv-opt" id="4a"><div class="dv-olabel"><a class="dv-oid" href="#4a">4a</a>First-launch onboarding</div>
+<x-import component-from-global-scope="IOSDevice" from="./ios-frame.jsx" hint-size="402px,874px">
+  <div data-screen-label="First launch setup" style="position:relative;height:100%;background:#F7F4EE;display:flex;flex-direction:column;padding:100px 28px 40px;box-sizing:border-box;overflow:hidden">
+    <div style="font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#C2571B">Welcome, Arjun</div>
+    <div style="font-family:'Instrument Serif',serif;font-size:36px;color:#1A1714;margin-top:8px;line-height:1.15">Set up your<br>daily practice</div>
+    <div style="font-size:15px;color:#8A8377;margin-top:8px;line-height:1.5">You can change all of this later in Profile.</div>
+    <div style="font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#8A8377;margin-top:30px">Your mantra</div>
+    <div style="margin-top:10px;background:#FFFFFF;border:1px solid #E4DED2;border-radius:18px;overflow:hidden">
+      <div style="display:flex;align-items:center;gap:12px;padding:13px 18px;border-bottom:.5px solid #EDE8DC">
+        <span style="flex:1;font-size:15.5px;font-weight:600;color:#1A1714">Om Namah Shivaya</span>
+        <div style="width:22px;height:22px;border-radius:50%;background:#C2571B;display:flex;align-items:center;justify-content:center"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="m4 12.5 5.5 5.5L20 6.5"></path></svg></div>
+      </div>
+      <div style="display:flex;align-items:center;gap:12px;padding:13px 18px;border-bottom:.5px solid #EDE8DC">
+        <span style="flex:1;font-size:15.5px;color:#1A1714">Gayatri Mantra</span>
+        <div style="width:22px;height:22px;border-radius:50%;border:1.5px solid #D8D1C2"></div>
+      </div>
+      <div style="display:flex;align-items:center;gap:12px;padding:13px 18px">
+        <span style="flex:1;font-size:15.5px;color:#1A1714">Hare Krishna</span>
+        <div style="width:22px;height:22px;border-radius:50%;border:1.5px solid #D8D1C2"></div>
+      </div>
+    </div>
+    <div style="font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#8A8377;margin-top:22px">Daily target</div>
+    <div style="display:flex;gap:8px;margin-top:10px">
+      <div style="flex:1;padding:12px 0;border-radius:12px;background:#FFFFFF;border:1px solid #E4DED2;color:#6E6558;font-size:13.5px;text-align:center">27</div>
+      <div style="flex:1;padding:12px 0;border-radius:12px;background:#FFFFFF;border:1px solid #E4DED2;color:#6E6558;font-size:13.5px;text-align:center">54</div>
+      <div style="flex:1;padding:12px 0;border-radius:12px;background:#1A1714;color:#F7F4EE;font-size:13.5px;font-weight:600;text-align:center">108</div>
+      <div style="flex:1;padding:12px 0;border-radius:12px;background:#FFFFFF;border:1px solid #E4DED2;color:#6E6558;font-size:13.5px;text-align:center">216</div>
+    </div>
+    <div style="font-size:12.5px;color:#8A8377;margin-top:8px">108 = one full mala</div>
+    <div style="display:flex;align-items:center;gap:14px;background:#FFFFFF;border:1px solid #E4DED2;border-radius:14px;padding:14px 16px;margin-top:22px">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1A1714" stroke-width="1.7"><path d="M6 9a6 6 0 0 1 12 0c0 5 2 6 2 6H4s2-1 2-6"></path><path d="M10 19a2 2 0 0 0 4 0"></path></svg>
+      <div style="flex:1;display:flex;flex-direction:column;gap:1px">
+        <span style="font-size:15px;color:#1A1714">Remind me daily</span>
+        <span style="font-size:12.5px;color:#8A8377">6:00 AM</span>
+      </div>
+      <div style="width:46px;height:28px;border-radius:99px;background:#3E7C4F;position:relative;flex:none"><div style="position:absolute;top:2px;right:2px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.2)"></div></div>
+    </div>
+    <div style="margin-top:auto;height:54px;border-radius:16px;background:#1A1714;color:#F7F4EE;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:600">Begin practice</div>
+  </div>
+</x-import>
+</div>
+
+<div style="align-self:center;font-size:22px;color:rgba(0,0,0,.28);padding:0 2px">→</div>
+
+<!-- ══════════ 4f REMINDER NOTIFICATION ══════════ -->
+<div class="dv-opt" id="4f"><div class="dv-olabel"><a class="dv-oid" href="#4f">4f</a>Daily reminder · lock screen</div>
+<x-import component-from-global-scope="IOSDevice" from="./ios-frame.jsx" dark="{{ true }}" hint-size="402px,874px">
+  <div data-screen-label="Reminder notification" style="position:relative;height:100%;background:linear-gradient(180deg,#241E18 0%,#3A2E22 55%,#1A1714 100%);display:flex;flex-direction:column;align-items:center;padding:110px 20px 40px;box-sizing:border-box">
+    <div style="font-size:20px;font-weight:600;color:rgba(247,244,238,.8)">Saturday, July 5</div>
+    <div style="font-family:-apple-system,system-ui;font-size:88px;font-weight:700;color:#F7F4EE;line-height:1;margin-top:2px;letter-spacing:1px">6:00</div>
+    <div style="width:100%;margin-top:52px;border-radius:22px;backdrop-filter:blur(24px) saturate(160%);-webkit-backdrop-filter:blur(24px) saturate(160%);background:rgba(247,244,238,.16);border:.5px solid rgba(255,255,255,.12);padding:14px 16px;box-sizing:border-box;display:flex;gap:12px;align-items:flex-start">
+      <div style="width:40px;height:40px;border-radius:10px;background:#1A1714;border:.5px solid rgba(255,255,255,.15);display:flex;align-items:center;justify-content:center;font-family:'Instrument Serif',serif;font-size:22px;color:#F7F4EE;flex:none">ॐ</div>
+      <div style="display:flex;flex-direction:column;gap:2px;flex:1;min-width:0">
+        <div style="display:flex;justify-content:space-between;align-items:baseline">
+          <span style="font-size:15px;font-weight:600;color:#F7F4EE">chanting</span>
+          <span style="font-size:12px;color:rgba(247,244,238,.55)">now</span>
+        </div>
+        <div style="font-size:14px;color:rgba(247,244,238,.92);line-height:1.4">Time for your morning practice. 108 chants today keeps your 12-day streak alive. 🪷</div>
+      </div>
+    </div>
+    <div style="margin-top:auto;display:flex;flex-direction:column;align-items:center;gap:10px">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="rgba(247,244,238,.7)" stroke-width="1.8"><rect x="5" y="10" width="14" height="10" rx="2.5"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3"></path></svg>
+      <span style="font-size:13px;color:rgba(247,244,238,.55)">Swipe up to open</span>
+    </div>
+  </div>
+</x-import>
+</div>
+</div>
+<p class="dv-next" style="margin:-18px 0 30px">4a appears once after <a class="dv-oid" href="#1b">1b</a> sign-up · <a class="dv-oid" href="#4f">4f</a> arrives at the chosen reminder time</p>
+
+<p class="dv-group">2 · Tab 1 — Dashboard → chanting session</p>
+<div class="dv-opts">
+<!-- ══════════ 1d TAB 1 · CHANT ══════════ -->
+<div class="dv-opt" id="1d"><div class="dv-olabel"><a class="dv-oid" href="#1d">1d</a>Tab 1 · Chant &amp; scores</div>
+<x-import component-from-global-scope="IOSDevice" from="./ios-frame.jsx" hint-size="402px,874px">
+  <div data-screen-label="Tab 1 Chant" style="position:relative;height:100%;background:#F7F4EE;display:flex;flex-direction:column;padding:76px 24px 0;box-sizing:border-box">
+    <div style="display:flex;align-items:baseline;justify-content:space-between">
+      <div style="font-family:'Instrument Serif',serif;font-size:28px;color:#1A1714">Good morning, Arjun</div>
+    </div>
+    <div style="font-size:13.5px;color:#8A8377;margin-top:2px">Friday, July 4</div>
+    <!-- scores -->
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:20px">
+      <div style="background:#FFFFFF;border:1px solid #E4DED2;border-radius:16px;padding:14px 14px 12px;display:flex;flex-direction:column;gap:2px">
+        <div style="font-family:'Instrument Serif',serif;font-size:26px;color:#1A1714">184</div>
+        <div style="font-size:11.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:#8A8377">Today</div>
+      </div>
+      <div style="background:#FFFFFF;border:1px solid #E4DED2;border-radius:16px;padding:14px 14px 12px;display:flex;flex-direction:column;gap:2px">
+        <div style="font-family:'Instrument Serif',serif;font-size:26px;color:#1A1714">12<span style="font-size:16px;color:#C2571B"> days</span></div>
+        <div style="font-size:11.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:#8A8377">Streak</div>
+      </div>
+      <div style="background:#FFFFFF;border:1px solid #E4DED2;border-radius:16px;padding:14px 14px 12px;display:flex;flex-direction:column;gap:2px">
+        <div style="font-family:'Instrument Serif',serif;font-size:26px;color:#1A1714">8,412</div>
+        <div style="font-size:11.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:#8A8377">All time</div>
+      </div>
+    </div>
+    <!-- chant details above the button -->
+    <div style="display:flex;flex-direction:column;align-items:center;gap:4px;margin-top:34px">
+      <div style="font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#C2571B">Current session · Mala 2 of 3</div>
+      <div style="font-size:13.5px;color:#8A8377">76 of 108 · 18 min</div>
+    </div>
+    <!-- big chant button -->
+    <div style="display:flex;justify-content:center;margin-top:18px">
+      <div style="width:272px;height:272px;border-radius:50%;background:#FFFFFF;border:1px solid #E4DED2;box-shadow:0 20px 44px rgba(26,23,20,.10), inset 0 0 0 10px #F7F4EE, inset 0 0 0 11px #EDE5D6;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;position:relative">
+        <div style="position:absolute;inset:22px;border-radius:50%;border:1.5px dashed #E8C9AC"></div>
+        <div style="font-family:'Instrument Serif',serif;font-size:15px;color:#C2571B">ॐ</div>
+        <div style="font-family:'Instrument Serif',serif;font-size:27px;color:#1A1714;text-align:center;line-height:1.2;max-width:190px">Om Namah Shivaya</div>
+        <div style="display:flex;align-items:center;gap:6px;margin-top:6px;padding:8px 18px;border-radius:99px;background:#1A1714"><span style="font-size:13px;font-weight:600;color:#F7F4EE">Continue chanting</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#F7F4EE" stroke-width="2.4"><path d="m9 4 8 8-8 8"></path></svg></div>
+      </div>
+    </div>
+    <!-- previous chanting -->
+    <div style="margin-top:28px;display:flex;flex-direction:column;gap:8px">
+      <div style="font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#8A8377">Previous chanting</div>
+      <div style="background:#FFFFFF;border:1px solid #E4DED2;border-radius:18px;overflow:hidden">
+        <div style="display:flex;align-items:center;gap:12px;padding:12px 16px;border-bottom:.5px solid #EDE8DC">
+          <div style="display:flex;flex-direction:column;gap:1px;flex:1;min-width:0">
+            <span style="font-size:14.5px;font-weight:600;color:#1A1714">Om Namah Shivaya</span>
+            <span style="font-size:12.5px;color:#8A8377">Yesterday · 24 min</span>
+          </div>
+          <span style="font-family:'Instrument Serif',serif;font-size:19px;color:#1A1714">216</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:12px;padding:12px 16px">
+          <div style="display:flex;flex-direction:column;gap:1px;flex:1;min-width:0">
+            <span style="font-size:14.5px;font-weight:600;color:#1A1714">Hare Krishna</span>
+            <span style="font-size:12.5px;color:#8A8377">Jul 2 · 15 min</span>
+          </div>
+          <span style="font-family:'Instrument Serif',serif;font-size:19px;color:#1A1714">108</span>
+        </div>
+      </div>
+    </div>
+    <!-- bottom nav -->
+    <div style="position:absolute;left:0;right:0;bottom:0;height:82px;backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);background:rgba(247,244,238,.82);border-top:.5px solid rgba(26,23,20,.12);display:flex;align-items:flex-start;justify-content:space-around;padding:12px 34px 0;box-sizing:border-box">
+      <svg width="27" height="27" viewBox="0 0 24 24" fill="#1A1714" stroke="#1A1714" stroke-width="1.4" stroke-linejoin="round"><path d="M3 10.2 12 3l9 7.2V21h-6v-6h-6v6H3Z"></path></svg>
+      <svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="#1A1714" stroke-width="1.7" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="m15.5 8.5-2 5-5 2 2-5Z"></path></svg>
+      <svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="#1A1714" stroke-width="1.7"><circle cx="12" cy="8.2" r="3.6"></circle><path d="M4.5 20.4c1.3-3.6 4.2-5.4 7.5-5.4s6.2 1.8 7.5 5.4"></path></svg>
+    </div>
+  </div>
+</x-import>
+</div>
+<div style="align-self:center;font-size:22px;color:rgba(0,0,0,.28);padding:0 2px">→</div>
+<!-- ══════════ 2a CHANTING SESSION ══════════ -->
+<div class="dv-opt" id="2a"><div class="dv-olabel"><a class="dv-oid" href="#2a">2a</a>Chanting session · tap to count</div>
+<x-import component-from-global-scope="IOSDevice" from="./ios-frame.jsx" hint-size="402px,874px">
+  <div data-screen-label="Chanting session" style="position:relative;height:100%;background:#F7F4EE;display:flex;flex-direction:column;padding:84px 28px 40px;box-sizing:border-box">
+    <div style="display:flex;align-items:center;justify-content:space-between">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1A1714" stroke-width="2"><path d="M15 4 7 12l8 8"></path></svg>
+      <span style="font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#8A8377">Session · 18:24</span>
+      <span style="font-size:14px;font-weight:600;color:#A8433B">End</span>
+    </div>
+    <!-- chant details above the button -->
+    <div style="display:flex;flex-direction:column;align-items:center;gap:8px;margin-top:46px">
+      <div style="font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#C2571B">Mala 2 of 3</div>
+      <div style="font-family:'Instrument Serif',serif;font-size:64px;line-height:1;color:#1A1714">76<span style="font-size:26px;color:#8A8377"> / 108</span></div>
+      <div style="width:180px;height:5px;border-radius:99px;background:#E4DED2;overflow:hidden"><div style="width:70%;height:100%;border-radius:99px;background:#C2571B"></div></div>
+    </div>
+    <!-- big chant button -->
+    <div style="display:flex;justify-content:center;margin-top:36px">
+      <div style="width:280px;height:280px;border-radius:50%;background:#1A1714;box-shadow:0 24px 52px rgba(26,23,20,.28), inset 0 0 0 10px #F7F4EE, inset 0 0 0 11px #1A1714;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;position:relative">
+        <div style="position:absolute;inset:22px;border-radius:50%;border:1.5px dashed rgba(247,244,238,.28)"></div>
+        <div style="font-family:'Instrument Serif',serif;font-size:17px;color:#C98E5F">ॐ</div>
+        <div style="font-family:'Instrument Serif',serif;font-size:29px;color:#F7F4EE;text-align:center;line-height:1.2;max-width:200px">Om Namah Shivaya</div>
+        <div style="font-size:12.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:rgba(247,244,238,.55);margin-top:4px">Tap to count</div>
+      </div>
+    </div>
+    <!-- noise meter below the button -->
+    <div style="margin-top:auto;background:#FFFFFF;border:1px solid #E4DED2;border-radius:18px;padding:14px 18px;display:flex;flex-direction:column;gap:9px">
+      <div style="display:flex;align-items:center;justify-content:space-between">
+        <div style="display:flex;align-items:center;gap:8px">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#1A1714" stroke-width="1.8"><rect x="9" y="3" width="6" height="11" rx="3"></rect><path d="M5 11a7 7 0 0 0 14 0"></path><path d="M12 18v3"></path></svg>
+          <span style="font-size:13px;font-weight:600;color:#1A1714">Ambient noise</span>
+        </div>
+        <span style="font-size:12.5px;font-weight:600;color:#3E7C4F">Quiet — good to chant</span>
+      </div>
+      <div style="display:flex;gap:4px;align-items:flex-end;height:22px">
+        <div style="flex:1;height:8px;border-radius:2px;background:#3E7C4F"></div><div style="flex:1;height:12px;border-radius:2px;background:#3E7C4F"></div><div style="flex:1;height:10px;border-radius:2px;background:#3E7C4F"></div><div style="flex:1;height:15px;border-radius:2px;background:#3E7C4F"></div><div style="flex:1;height:11px;border-radius:2px;background:#8FB99A"></div><div style="flex:1;height:9px;border-radius:2px;background:#E4DED2"></div><div style="flex:1;height:13px;border-radius:2px;background:#E4DED2"></div><div style="flex:1;height:17px;border-radius:2px;background:#E4DED2"></div><div style="flex:1;height:12px;border-radius:2px;background:#E4DED2"></div><div style="flex:1;height:19px;border-radius:2px;background:#E4DED2"></div><div style="flex:1;height:14px;border-radius:2px;background:#E4DED2"></div><div style="flex:1;height:22px;border-radius:2px;background:#E4DED2"></div>
+      </div>
+    </div>
+  </div>
+</x-import>
+</div>
+<div style="align-self:center;font-size:22px;color:rgba(0,0,0,.28);padding:0 2px">→</div>
+
+<!-- ══════════ 4b TOO NOISY ══════════ -->
+<div class="dv-opt" id="4b"><div class="dv-olabel"><a class="dv-oid" href="#4b">4b</a>Session · too-noisy state</div>
+<x-import component-from-global-scope="IOSDevice" from="./ios-frame.jsx" hint-size="402px,874px">
+  <div data-screen-label="Session too noisy" style="position:relative;height:100%;background:#F7F4EE;display:flex;flex-direction:column;padding:84px 28px 40px;box-sizing:border-box">
+    <div style="display:flex;align-items:center;justify-content:space-between">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1A1714" stroke-width="2"><path d="M15 4 7 12l8 8"></path></svg>
+      <span style="font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#8A8377">Session · 19:02</span>
+      <span style="font-size:14px;font-weight:600;color:#A8433B">End</span>
+    </div>
+    <div style="display:flex;flex-direction:column;align-items:center;gap:8px;margin-top:46px">
+      <div style="font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#C2571B">Mala 2 of 3</div>
+      <div style="font-family:'Instrument Serif',serif;font-size:64px;line-height:1;color:#1A1714">81<span style="font-size:26px;color:#8A8377"> / 108</span></div>
+      <div style="width:180px;height:5px;border-radius:99px;background:#E4DED2;overflow:hidden"><div style="width:75%;height:100%;border-radius:99px;background:#C2571B"></div></div>
+    </div>
+    <div style="display:flex;justify-content:center;margin-top:36px">
+      <div style="width:280px;height:280px;border-radius:50%;background:#1A1714;box-shadow:0 24px 52px rgba(26,23,20,.28), inset 0 0 0 10px #F7F4EE, inset 0 0 0 11px #1A1714;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;position:relative">
+        <div style="position:absolute;inset:22px;border-radius:50%;border:1.5px dashed rgba(247,244,238,.28)"></div>
+        <div style="font-family:'Instrument Serif',serif;font-size:17px;color:#C98E5F">ॐ</div>
+        <div style="font-family:'Instrument Serif',serif;font-size:29px;color:#F7F4EE;text-align:center;line-height:1.2;max-width:200px">Om Namah Shivaya</div>
+        <div style="font-size:12.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:rgba(247,244,238,.55);margin-top:4px">Tap to count</div>
+      </div>
+    </div>
+    <div style="margin-top:auto;background:#FBF1EC;border:1px solid #E8C4B2;border-radius:18px;padding:14px 18px;display:flex;flex-direction:column;gap:9px">
+      <div style="display:flex;align-items:center;justify-content:space-between">
+        <div style="display:flex;align-items:center;gap:8px">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#A8433B" stroke-width="1.8"><rect x="9" y="3" width="6" height="11" rx="3"></rect><path d="M5 11a7 7 0 0 0 14 0"></path><path d="M12 18v3"></path></svg>
+          <span style="font-size:13px;font-weight:600;color:#A8433B">Ambient noise</span>
+        </div>
+        <span style="font-size:12.5px;font-weight:600;color:#A8433B">Too noisy</span>
+      </div>
+      <div style="display:flex;gap:4px;align-items:flex-end;height:22px">
+        <div style="flex:1;height:8px;border-radius:2px;background:#A8433B"></div><div style="flex:1;height:14px;border-radius:2px;background:#A8433B"></div><div style="flex:1;height:11px;border-radius:2px;background:#A8433B"></div><div style="flex:1;height:17px;border-radius:2px;background:#A8433B"></div><div style="flex:1;height:13px;border-radius:2px;background:#A8433B"></div><div style="flex:1;height:19px;border-radius:2px;background:#A8433B"></div><div style="flex:1;height:15px;border-radius:2px;background:#C97A3F"></div><div style="flex:1;height:21px;border-radius:2px;background:#C97A3F"></div><div style="flex:1;height:17px;border-radius:2px;background:#C97A3F"></div><div style="flex:1;height:22px;border-radius:2px;background:#E0B08C"></div><div style="flex:1;height:16px;border-radius:2px;background:#EBD3BC"></div><div style="flex:1;height:20px;border-radius:2px;background:#EBD3BC"></div>
+      </div>
+      <div style="font-size:12.5px;color:#8A6558;line-height:1.45">A quieter spot helps you keep focus — or plug in earphones with a background sound.</div>
+    </div>
+  </div>
+</x-import>
+</div>
+
+<div style="align-self:center;font-size:22px;color:rgba(0,0,0,.28);padding:0 2px">→</div>
+
+<!-- ══════════ 4c SESSION COMPLETE ══════════ -->
+<div class="dv-opt" id="4c"><div class="dv-olabel"><a class="dv-oid" href="#4c">4c</a>Session complete</div>
+<x-import component-from-global-scope="IOSDevice" from="./ios-frame.jsx" hint-size="402px,874px">
+  <div data-screen-label="Session complete" style="position:relative;height:100%;background:#F7F4EE;display:flex;flex-direction:column;align-items:center;padding:84px 28px 40px;box-sizing:border-box;text-align:center">
+    <div style="margin-top:66px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#C2571B">Session complete</div>
+    <div style="font-family:'Instrument Serif',serif;font-size:96px;line-height:1;color:#1A1714;margin-top:14px">108</div>
+    <div style="font-size:15px;color:#8A8377;margin-top:6px">chants · Om Namah Shivaya</div>
+    <div style="margin-top:30px;background:#FFFFFF;border:1px solid #E4DED2;border-radius:18px;padding:16px 22px;display:flex;gap:24px">
+      <div style="display:flex;flex-direction:column;gap:2px"><span style="font-family:'Instrument Serif',serif;font-size:22px;color:#1A1714">24<span style="font-size:14px;color:#8A8377"> min</span></span><span style="font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:#8A8377">Time</span></div>
+      <div style="width:1px;background:#EDE8DC"></div>
+      <div style="display:flex;flex-direction:column;gap:2px"><span style="font-family:'Instrument Serif',serif;font-size:22px;color:#1A1714">1</span><span style="font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:#8A8377">Mala</span></div>
+      <div style="width:1px;background:#EDE8DC"></div>
+      <div style="display:flex;flex-direction:column;gap:2px"><span style="font-family:'Instrument Serif',serif;font-size:22px;color:#1A1714">292</span><span style="font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:#8A8377">Today</span></div>
+    </div>
+    <div style="margin-top:16px;display:flex;align-items:center;gap:8px;background:#EEF3EC;border:1px solid #CBDCC9;border-radius:99px;padding:8px 16px">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#3E7C4F" stroke-width="2"><path d="M12 3c2 3.5 6 4.5 6 9a6 6 0 0 1-12 0c0-4.5 4-5.5 6-9Z"></path></svg>
+      <span style="font-size:13.5px;font-weight:600;color:#3E7C4F">12-day streak kept</span>
+    </div>
+    <div style="margin-top:auto;width:100%;display:flex;flex-direction:column;gap:10px">
+      <div style="height:54px;border-radius:16px;background:#1A1714;color:#F7F4EE;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:600">Done</div>
+      <div style="height:54px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:600;color:#8A8377">Chant one more mala</div>
+    </div>
+  </div>
+</x-import>
+</div>
+
+<div style="align-self:center;font-size:22px;color:rgba(0,0,0,.28);padding:0 2px">→</div>
+
+<!-- ══════════ 4d MILESTONE ══════════ -->
+<div class="dv-opt" id="4d"><div class="dv-olabel"><a class="dv-oid" href="#4d">4d</a>Milestone badge · 10K</div>
+<x-import component-from-global-scope="IOSDevice" from="./ios-frame.jsx" dark="{{ true }}" hint-size="402px,874px">
+  <div data-screen-label="Milestone 10K" style="position:relative;height:100%;background:#1A1714;display:flex;flex-direction:column;align-items:center;padding:84px 28px 40px;box-sizing:border-box;text-align:center;overflow:hidden">
+    <div style="position:absolute;top:120px;left:50%;transform:translateX(-50%);width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(194,87,27,.28) 0%,rgba(194,87,27,0) 68%)"></div>
+    <div style="margin-top:96px;position:relative;width:148px;height:148px;border-radius:50%;background:#F7F4EE;box-shadow:0 0 0 10px rgba(247,244,238,.08), 0 0 0 22px rgba(247,244,238,.04), 0 24px 60px rgba(0,0,0,.45);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px">
+      <div style="font-family:'Instrument Serif',serif;font-size:44px;color:#C2571B;line-height:1">10K</div>
+      <div style="font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#8A8377">Chants</div>
+    </div>
+    <div style="font-family:'Instrument Serif',serif;font-size:36px;color:#F7F4EE;margin-top:42px;line-height:1.2;position:relative">Ten thousand<br>chants</div>
+    <div style="font-size:14.5px;color:rgba(247,244,238,.6);margin-top:12px;line-height:1.5;max-width:270px;position:relative">Reached on July 5, 2026 — 114 days of steady practice.</div>
+    <div style="margin-top:auto;width:100%;display:flex;flex-direction:column;gap:10px;position:relative">
+      <div style="height:54px;border-radius:16px;background:#F7F4EE;color:#1A1714;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:600">Keep going</div>
+      <div style="height:54px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:600;color:rgba(247,244,238,.55)">Share</div>
+    </div>
+  </div>
+</x-import>
+</div>
+
+<div style="align-self:center;font-size:22px;color:rgba(0,0,0,.28);padding:0 2px">→</div>
+
+<!-- ══════════ 4e HISTORY ══════════ -->
+<div class="dv-opt" id="4e"><div class="dv-olabel"><a class="dv-oid" href="#4e">4e</a>History · calendar</div>
+<x-import component-from-global-scope="IOSDevice" from="./ios-frame.jsx" hint-size="402px,874px">
+  <div data-screen-label="History" style="position:relative;height:100%;background:#F7F4EE;display:flex;flex-direction:column;padding:84px 28px 40px;box-sizing:border-box;overflow:hidden">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1A1714" stroke-width="2" style="margin-bottom:24px"><path d="M15 4 7 12l8 8"></path></svg>
+    <div style="display:flex;align-items:baseline;justify-content:space-between">
+      <div style="font-family:'Instrument Serif',serif;font-size:36px;color:#1A1714">History</div>
+      <div style="display:flex;align-items:center;gap:14px">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8A8377" stroke-width="2"><path d="m15 5-7 7 7 7"></path></svg>
+        <span style="font-size:14.5px;font-weight:600;color:#1A1714">July 2026</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D8D1C2" stroke-width="2"><path d="m9 5 7 7-7 7"></path></svg>
+      </div>
+    </div>
+    <!-- calendar -->
+    <div style="margin-top:22px;background:#FFFFFF;border:1px solid #E4DED2;border-radius:20px;padding:18px 16px">
+      <div style="display:grid;grid-template-columns:repeat(7,1fr);gap:6px;text-align:center;font-size:11px;font-weight:600;letter-spacing:.04em;color:#B7AF9F;margin-bottom:10px"><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span></div>
+      <div style="display:grid;grid-template-columns:repeat(7,1fr);gap:6px">
+        <span></span><span></span>
+        <div style="aspect-ratio:1;border-radius:10px;background:#F3E9DB;display:flex;align-items:center;justify-content:center;font-size:13px;color:#6E6558">1</div>
+        <div style="aspect-ratio:1;border-radius:10px;background:#E8C9AC;display:flex;align-items:center;justify-content:center;font-size:13px;color:#5C4632">2</div>
+        <div style="aspect-ratio:1;border-radius:10px;background:#DE9A66;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;color:#3E2A18">3</div>
+        <div style="aspect-ratio:1;border-radius:10px;background:#C2571B;box-shadow:0 0 0 2px #F7F4EE, 0 0 0 3.5px #1A1714;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:#FFF">4</div>
+        <div style="aspect-ratio:1;border-radius:10px;background:#E8C9AC;display:flex;align-items:center;justify-content:center;font-size:13px;color:#5C4632">5</div>
+        <div style="aspect-ratio:1;border-radius:10px;border:1px dashed #E4DED2;display:flex;align-items:center;justify-content:center;font-size:13px;color:#B7AF9F">6</div>
+        <div style="aspect-ratio:1;border-radius:10px;border:1px dashed #E4DED2;display:flex;align-items:center;justify-content:center;font-size:13px;color:#B7AF9F">7</div>
+        <div style="aspect-ratio:1;border-radius:10px;border:1px dashed #E4DED2;display:flex;align-items:center;justify-content:center;font-size:13px;color:#B7AF9F">8</div>
+        <div style="aspect-ratio:1;border-radius:10px;border:1px dashed #E4DED2;display:flex;align-items:center;justify-content:center;font-size:13px;color:#B7AF9F">9</div>
+        <div style="aspect-ratio:1;border-radius:10px;border:1px dashed #E4DED2;display:flex;align-items:center;justify-content:center;font-size:13px;color:#B7AF9F">10</div>
+        <div style="aspect-ratio:1;border-radius:10px;border:1px dashed #E4DED2;display:flex;align-items:center;justify-content:center;font-size:13px;color:#B7AF9F">11</div>
+        <div style="aspect-ratio:1;border-radius:10px;border:1px dashed #E4DED2;display:flex;align-items:center;justify-content:center;font-size:13px;color:#B7AF9F">12</div>
+      </div>
+      <div style="display:flex;align-items:center;gap:8px;margin-top:14px;justify-content:flex-end">
+        <span style="font-size:11px;color:#8A8377">Less</span>
+        <div style="width:12px;height:12px;border-radius:4px;background:#F3E9DB"></div>
+        <div style="width:12px;height:12px;border-radius:4px;background:#E8C9AC"></div>
+        <div style="width:12px;height:12px;border-radius:4px;background:#DE9A66"></div>
+        <div style="width:12px;height:12px;border-radius:4px;background:#C2571B"></div>
+        <span style="font-size:11px;color:#8A8377">More</span>
+      </div>
+    </div>
+    <!-- selected day -->
+    <div style="font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#8A8377;margin-top:20px">Friday, July 4 · 292 chants</div>
+    <div style="margin-top:10px;background:#FFFFFF;border:1px solid #E4DED2;border-radius:18px;overflow:hidden">
+      <div style="display:flex;align-items:center;gap:12px;padding:12px 16px;border-bottom:.5px solid #EDE8DC">
+        <div style="display:flex;flex-direction:column;gap:1px;flex:1;min-width:0">
+          <span style="font-size:14.5px;font-weight:600;color:#1A1714">Om Namah Shivaya</span>
+          <span style="font-size:12.5px;color:#8A8377">6:12 AM · 24 min · quiet room</span>
+        </div>
+        <span style="font-family:'Instrument Serif',serif;font-size:19px;color:#1A1714">108</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:12px;padding:12px 16px">
+        <div style="display:flex;flex-direction:column;gap:1px;flex:1;min-width:0">
+          <span style="font-size:14.5px;font-weight:600;color:#1A1714">Om Namah Shivaya</span>
+          <span style="font-size:12.5px;color:#8A8377">8:40 PM · 41 min · some noise</span>
+        </div>
+        <span style="font-family:'Instrument Serif',serif;font-size:19px;color:#1A1714">184</span>
+      </div>
+    </div>
+  </div>
+</x-import>
+</div>
+</div>
+<p class="dv-next" style="margin:-18px 0 30px"><a class="dv-oid" href="#4b">4b</a> replaces the meter in <a class="dv-oid" href="#2a">2a</a> when loud · <a class="dv-oid" href="#4c">4c</a> follows "End" · <a class="dv-oid" href="#4d">4d</a> appears at milestones · <a class="dv-oid" href="#4e">4e</a> opens from the dashboard stats</p>
+
+<p class="dv-group">3 · Tab 2 — Practices → create your own</p>
+<div class="dv-opts">
+<!-- ══════════ 1e TAB 2 · PRACTICES ══════════ -->
+<div class="dv-opt" id="1e"><div class="dv-olabel"><a class="dv-oid" href="#1e">1e</a>Tab 2 · Practices</div>
+<x-import component-from-global-scope="IOSDevice" from="./ios-frame.jsx" hint-size="402px,874px">
+  <div data-screen-label="Tab 2 Practices" style="position:relative;height:100%;background:#F7F4EE;display:flex;flex-direction:column;padding:76px 24px 0;box-sizing:border-box;overflow:hidden">
+    <div style="font-family:'Instrument Serif',serif;font-size:28px;color:#1A1714">Practices</div>
+    <div style="font-size:13.5px;color:#8A8377;margin-top:2px">Pick a goal, or make your own</div>
+    <!-- active practice -->
+    <div style="margin-top:20px;background:#1A1714;border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:14px">
+      <div style="display:flex;align-items:center;justify-content:space-between">
+        <span style="font-size:11.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#C98E5F">Active now</span>
+        <span style="font-size:12px;color:rgba(247,244,238,.6)">Day 4 of 7</span>
+      </div>
+      <div style="font-family:'Instrument Serif',serif;font-size:24px;color:#F7F4EE">7-Day Sadhana</div>
+      <div style="display:flex;flex-direction:column;gap:7px">
+        <div style="height:6px;border-radius:99px;background:rgba(247,244,238,.16);overflow:hidden"><div style="width:54%;height:100%;border-radius:99px;background:#C2571B"></div></div>
+        <div style="display:flex;justify-content:space-between;font-size:12px;color:rgba(247,244,238,.6)"><span>408 of 756 chants</span><span>54%</span></div>
+      </div>
+    </div>
+    <!-- practice list -->
+    <div style="display:flex;flex-direction:column;gap:10px;margin-top:18px">
+      <div style="background:#FFFFFF;border:1px solid #E4DED2;border-radius:18px;padding:16px 18px;display:flex;align-items:center;gap:14px">
+        <div style="width:44px;height:44px;border-radius:14px;background:#F3E9DB;display:flex;align-items:center;justify-content:center;font-family:'Instrument Serif',serif;font-size:17px;color:#C2571B;flex:none">10K</div>
+        <div style="display:flex;flex-direction:column;gap:2px;min-width:0;flex:1">
+          <div style="font-size:16px;font-weight:600;color:#1A1714">10,000 Chants</div>
+          <div style="font-size:13px;color:#8A8377">At your own pace · no time limit</div>
+        </div>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#B7AF9F" stroke-width="2"><path d="m9 4 8 8-8 8"></path></svg>
+      </div>
+      <div style="background:#FFFFFF;border:1px solid #E4DED2;border-radius:18px;padding:16px 18px;display:flex;align-items:center;gap:14px">
+        <div style="width:44px;height:44px;border-radius:14px;background:#F3E9DB;display:flex;align-items:center;justify-content:center;font-family:'Instrument Serif',serif;font-size:17px;color:#C2571B;flex:none">108</div>
+        <div style="display:flex;flex-direction:column;gap:2px;min-width:0;flex:1">
+          <div style="font-size:16px;font-weight:600;color:#1A1714">One Mala a Day</div>
+          <div style="font-size:13px;color:#8A8377">108 chants daily · builds your streak</div>
+        </div>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#B7AF9F" stroke-width="2"><path d="m9 4 8 8-8 8"></path></svg>
+      </div>
+      <div style="background:#FFFFFF;border:1px solid #E4DED2;border-radius:18px;padding:16px 18px;display:flex;align-items:center;gap:14px">
+        <div style="width:44px;height:44px;border-radius:14px;background:#F3E9DB;display:flex;align-items:center;justify-content:center;font-family:'Instrument Serif',serif;font-size:17px;color:#C2571B;flex:none">21</div>
+        <div style="display:flex;flex-direction:column;gap:2px;min-width:0;flex:1">
+          <div style="font-size:16px;font-weight:600;color:#1A1714">21-Day Streak</div>
+          <div style="font-size:13px;color:#8A8377">Chant every day for three weeks</div>
+        </div>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#B7AF9F" stroke-width="2"><path d="m9 4 8 8-8 8"></path></svg>
+      </div>
+      <!-- custom -->
+      <div style="border:1.5px dashed #C9BFA9;border-radius:18px;padding:16px 18px;display:flex;align-items:center;gap:14px">
+        <div style="width:44px;height:44px;border-radius:14px;background:#F7F4EE;border:1px solid #E4DED2;display:flex;align-items:center;justify-content:center;flex:none">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C2571B" stroke-width="2"><path d="M12 5v14M5 12h14"></path></svg>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:2px">
+          <div style="font-size:16px;font-weight:600;color:#1A1714">Create your own</div>
+          <div style="font-size:13px;color:#8A8377">Set a mantra, target and duration</div>
+        </div>
+      </div>
+    </div>
+    <!-- bottom nav -->
+    <div style="position:absolute;left:0;right:0;bottom:0;height:82px;backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);background:rgba(247,244,238,.82);border-top:.5px solid rgba(26,23,20,.12);display:flex;align-items:flex-start;justify-content:space-around;padding:12px 34px 0;box-sizing:border-box">
+      <svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="#1A1714" stroke-width="1.7" stroke-linejoin="round"><path d="M3 10.2 12 3l9 7.2V21h-6v-6h-6v6H3Z"></path></svg>
+      <svg width="27" height="27" viewBox="0 0 24 24" fill="#1A1714" stroke="#1A1714" stroke-width="1.6" stroke-linejoin="round"><circle cx="12" cy="12" r="9" fill="none"></circle><path d="m15.5 8.5-2 5-5 2 2-5Z"></path></svg>
+      <svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="#1A1714" stroke-width="1.7"><circle cx="12" cy="8.2" r="3.6"></circle><path d="M4.5 20.4c1.3-3.6 4.2-5.4 7.5-5.4s6.2 1.8 7.5 5.4"></path></svg>
+    </div>
+  </div>
+</x-import>
+</div>
+<div style="align-self:center;font-size:22px;color:rgba(0,0,0,.28);padding:0 2px">→</div>
+<!-- ══════════ 3a CREATE PRACTICE ══════════ -->
+<div class="dv-opt" id="3a"><div class="dv-olabel"><a class="dv-oid" href="#3a">3a</a>Create practice · form</div>
+<x-import component-from-global-scope="IOSDevice" from="./ios-frame.jsx" hint-size="402px,874px">
+  <div data-screen-label="Create practice" style="position:relative;height:100%;background:#F7F4EE;display:flex;flex-direction:column;padding:84px 28px 40px;box-sizing:border-box;overflow:hidden">
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:24px">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1A1714" stroke-width="2"><path d="M15 4 7 12l8 8"></path></svg>
+    </div>
+    <div style="font-family:'Instrument Serif',serif;font-size:36px;color:#1A1714">New practice</div>
+    <div style="font-size:15px;color:#8A8377;margin-top:6px;line-height:1.5">Set your own mantra, target and pace.</div>
+    <div style="display:flex;flex-direction:column;gap:16px;margin-top:28px">
+      <div style="display:flex;flex-direction:column;gap:6px">
+        <label style="font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#8A8377">Practice name</label>
+        <div style="height:52px;border-radius:14px;background:#FFFFFF;border:2px solid #1A1714;display:flex;align-items:center;padding:0 15px;font-size:16px;color:#1A1714">Morning Gayatri<span style="width:1.5px;height:20px;background:#C2571B;margin-left:2px"></span></div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:6px">
+        <label style="font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#8A8377">Mantra</label>
+        <div style="height:52px;border-radius:14px;background:#FFFFFF;border:1px solid #E4DED2;display:flex;align-items:center;justify-content:space-between;padding:0 16px;font-size:16px;color:#1A1714">Gayatri Mantra
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#B7AF9F" stroke-width="2"><path d="m5 9 7 7 7-7"></path></svg>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:8px">
+        <label style="font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#8A8377">Goal type</label>
+        <div style="display:flex;gap:8px">
+          <div style="flex:1;padding:11px 0;border-radius:12px;background:#1A1714;color:#F7F4EE;font-size:13.5px;font-weight:600;text-align:center">Total count</div>
+          <div style="flex:1;padding:11px 0;border-radius:12px;background:#FFFFFF;border:1px solid #E4DED2;color:#6E6558;font-size:13.5px;text-align:center">Daily count</div>
+          <div style="flex:1;padding:11px 0;border-radius:12px;background:#FFFFFF;border:1px solid #E4DED2;color:#6E6558;font-size:13.5px;text-align:center">Streak</div>
+        </div>
+      </div>
+      <div style="display:flex;gap:12px">
+        <div style="flex:1;display:flex;flex-direction:column;gap:6px">
+          <label style="font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#8A8377">Target</label>
+          <div style="height:52px;border-radius:14px;background:#FFFFFF;border:1px solid #E4DED2;display:flex;align-items:center;justify-content:space-between;padding:0 16px;font-size:16px;color:#1A1714">1,008 chants
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#B7AF9F" stroke-width="2"><path d="m5 9 7 7 7-7"></path></svg>
+          </div>
+        </div>
+        <div style="flex:1;display:flex;flex-direction:column;gap:6px">
+          <label style="font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#8A8377">Duration</label>
+          <div style="height:52px;border-radius:14px;background:#FFFFFF;border:1px solid #E4DED2;display:flex;align-items:center;justify-content:space-between;padding:0 16px;font-size:16px;color:#1A1714">9 days
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#B7AF9F" stroke-width="2"><path d="m5 9 7 7 7-7"></path></svg>
+          </div>
+        </div>
+      </div>
+      <div style="display:flex;align-items:center;gap:14px;background:#FFFFFF;border:1px solid #E4DED2;border-radius:14px;padding:14px 16px">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1A1714" stroke-width="1.7"><path d="M6 9a6 6 0 0 1 12 0c0 5 2 6 2 6H4s2-1 2-6"></path><path d="M10 19a2 2 0 0 0 4 0"></path></svg>
+        <div style="flex:1;display:flex;flex-direction:column;gap:1px">
+          <span style="font-size:15px;color:#1A1714">Daily reminder</span>
+          <span style="font-size:12.5px;color:#8A8377">6:00 AM</span>
+        </div>
+        <div style="width:46px;height:28px;border-radius:99px;background:#3E7C4F;position:relative;flex:none"><div style="position:absolute;top:2px;right:2px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.2)"></div></div>
+      </div>
+      <div style="font-size:12.5px;color:#8A8377;line-height:1.5;display:flex;gap:8px;align-items:flex-start">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#C2571B" stroke-width="1.8" style="flex:none;margin-top:2px"><circle cx="12" cy="12" r="9"></circle><path d="M12 8v5M12 16.5v.5"></path></svg>
+        That&rsquo;s about 112 chants a day — a little over one mala.
+      </div>
+    </div>
+    <div style="margin-top:auto;height:54px;border-radius:16px;background:#1A1714;color:#F7F4EE;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:600">Create practice</div>
+  </div>
+</x-import>
+</div>
+<div style="align-self:center;font-size:22px;color:rgba(0,0,0,.28);padding:0 2px">→</div>
+<!-- ══════════ 3b MANTRA PICKER ══════════ -->
+<div class="dv-opt" id="3b"><div class="dv-olabel"><a class="dv-oid" href="#3b">3b</a>Mantra picker · sheet</div>
+<x-import component-from-global-scope="IOSDevice" from="./ios-frame.jsx" hint-size="402px,874px">
+  <div data-screen-label="Mantra picker" style="position:relative;height:100%;background:#F7F4EE;box-sizing:border-box;overflow:hidden">
+    <!-- dimmed form behind -->
+    <div style="position:absolute;inset:0;padding:84px 28px 0;box-sizing:border-box;filter:blur(1px);opacity:.45">
+      <div style="font-family:'Instrument Serif',serif;font-size:36px;color:#1A1714">New practice</div>
+      <div style="font-size:15px;color:#8A8377;margin-top:6px">Set your own mantra, target and pace.</div>
+    </div>
+    <div style="position:absolute;inset:0;background:rgba(26,23,20,.32)"></div>
+    <!-- sheet -->
+    <div style="position:absolute;left:0;right:0;bottom:0;background:#F7F4EE;border-radius:28px 28px 0 0;padding:12px 24px 44px;box-sizing:border-box;box-shadow:0 -12px 40px rgba(26,23,20,.25)">
+      <div style="width:40px;height:5px;border-radius:99px;background:#D8D1C2;margin:0 auto 18px"></div>
+      <div style="font-family:'Instrument Serif',serif;font-size:26px;color:#1A1714">Choose a mantra</div>
+      <div style="margin-top:14px;height:44px;border-radius:12px;background:#FFFFFF;border:1px solid #E4DED2;display:flex;align-items:center;gap:10px;padding:0 14px">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8A8377" stroke-width="2"><circle cx="11" cy="11" r="7"></circle><path d="m16.5 16.5 4 4"></path></svg>
+        <span style="font-size:15px;color:#B7AF9F">Search mantras</span>
+      </div>
+      <div style="margin-top:14px;background:#FFFFFF;border:1px solid #E4DED2;border-radius:18px;overflow:hidden">
+        <div style="display:flex;align-items:center;gap:12px;padding:14px 18px;border-bottom:.5px solid #EDE8DC">
+          <div style="display:flex;flex-direction:column;gap:1px;flex:1">
+            <span style="font-size:15.5px;font-weight:600;color:#1A1714">Gayatri Mantra</span>
+            <span style="font-size:13px;color:#8A8377">ॐ भूर्भुवः स्वः…</span>
+          </div>
+          <div style="width:22px;height:22px;border-radius:50%;background:#C2571B;display:flex;align-items:center;justify-content:center"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="m4 12.5 5.5 5.5L20 6.5"></path></svg></div>
+        </div>
+        <div style="display:flex;align-items:center;gap:12px;padding:14px 18px;border-bottom:.5px solid #EDE8DC">
+          <div style="display:flex;flex-direction:column;gap:1px;flex:1">
+            <span style="font-size:15.5px;font-weight:600;color:#1A1714">Om Namah Shivaya</span>
+            <span style="font-size:13px;color:#8A8377">ॐ नमः शिवाय</span>
+          </div>
+          <div style="width:22px;height:22px;border-radius:50%;border:1.5px solid #D8D1C2"></div>
+        </div>
+        <div style="display:flex;align-items:center;gap:12px;padding:14px 18px;border-bottom:.5px solid #EDE8DC">
+          <div style="display:flex;flex-direction:column;gap:1px;flex:1">
+            <span style="font-size:15.5px;font-weight:600;color:#1A1714">Hare Krishna</span>
+            <span style="font-size:13px;color:#8A8377">हरे कृष्ण हरे कृष्ण…</span>
+          </div>
+          <div style="width:22px;height:22px;border-radius:50%;border:1.5px solid #D8D1C2"></div>
+        </div>
+        <div style="display:flex;align-items:center;gap:12px;padding:14px 18px">
+          <div style="display:flex;flex-direction:column;gap:1px;flex:1">
+            <span style="font-size:15.5px;font-weight:600;color:#1A1714">Om Mani Padme Hum</span>
+            <span style="font-size:13px;color:#8A8377">ॐ मणि पद्मे हूँ</span>
+          </div>
+          <div style="width:22px;height:22px;border-radius:50%;border:1.5px solid #D8D1C2"></div>
+        </div>
+      </div>
+      <div style="margin-top:12px;border:1.5px dashed #C9BFA9;border-radius:14px;padding:13px 16px;display:flex;align-items:center;gap:12px">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C2571B" stroke-width="2"><path d="M12 5v14M5 12h14"></path></svg>
+        <span style="font-size:14.5px;font-weight:600;color:#1A1714">Add your own mantra</span>
+      </div>
+    </div>
+  </div>
+</x-import>
+</div>
+<div style="align-self:center;font-size:22px;color:rgba(0,0,0,.28);padding:0 2px">→</div>
+<!-- ══════════ 3c PRACTICE CREATED ══════════ -->
+<div class="dv-opt" id="3c"><div class="dv-olabel"><a class="dv-oid" href="#3c">3c</a>Practice created · confirmation</div>
+<x-import component-from-global-scope="IOSDevice" from="./ios-frame.jsx" hint-size="402px,874px">
+  <div data-screen-label="Practice created" style="position:relative;height:100%;background:#F7F4EE;display:flex;flex-direction:column;align-items:center;padding:84px 28px 40px;box-sizing:border-box;text-align:center">
+    <div style="margin-top:90px;width:76px;height:76px;border-radius:50%;background:#1A1714;display:flex;align-items:center;justify-content:center;box-shadow:0 16px 36px rgba(26,23,20,.22)">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#F7F4EE" stroke-width="2.4"><path d="m4 12.5 5.5 5.5L20 6.5"></path></svg>
+    </div>
+    <div style="font-family:'Instrument Serif',serif;font-size:34px;color:#1A1714;margin-top:28px;line-height:1.15">Morning Gayatri<br>is ready</div>
+    <div style="font-size:15px;color:#8A8377;margin-top:10px;line-height:1.5;max-width:280px">1,008 chants over 9 days — about 112 a day. We&rsquo;ll remind you at 6:00 AM.</div>
+    <div style="margin-top:28px;background:#FFFFFF;border:1px solid #E4DED2;border-radius:18px;padding:16px 20px;display:flex;gap:24px">
+      <div style="display:flex;flex-direction:column;gap:2px"><span style="font-family:'Instrument Serif',serif;font-size:22px;color:#1A1714">1,008</span><span style="font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:#8A8377">Target</span></div>
+      <div style="width:1px;background:#EDE8DC"></div>
+      <div style="display:flex;flex-direction:column;gap:2px"><span style="font-family:'Instrument Serif',serif;font-size:22px;color:#1A1714">9</span><span style="font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:#8A8377">Days</span></div>
+      <div style="width:1px;background:#EDE8DC"></div>
+      <div style="display:flex;flex-direction:column;gap:2px"><span style="font-family:'Instrument Serif',serif;font-size:22px;color:#C2571B">112</span><span style="font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:#8A8377">Per day</span></div>
+    </div>
+    <div style="margin-top:auto;width:100%;display:flex;flex-direction:column;gap:10px">
+      <div style="height:54px;border-radius:16px;background:#1A1714;color:#F7F4EE;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:600">Start chanting now</div>
+      <div style="height:54px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:600;color:#8A8377">Back to practices</div>
+    </div>
+  </div>
+</x-import>
+</div>
+</div>
+<p class="dv-group">4 · Tab 3 — Profile → details</p>
+<div class="dv-opts">
+<!-- ══════════ 1f TAB 3 · PROFILE ══════════ -->
+<div class="dv-opt" id="1f"><div class="dv-olabel"><a class="dv-oid" href="#1f">1f</a>Tab 3 · Profile &amp; settings</div>
+<x-import component-from-global-scope="IOSDevice" from="./ios-frame.jsx" hint-size="402px,874px">
+  <div data-screen-label="Tab 3 Profile" style="position:relative;height:100%;background:#F7F4EE;display:flex;flex-direction:column;padding:76px 24px 0;box-sizing:border-box;overflow:hidden">
+    <div style="font-family:'Instrument Serif',serif;font-size:28px;color:#1A1714">Profile</div>
+    <!-- identity card -->
+    <div style="margin-top:18px;background:#FFFFFF;border:1px solid #E4DED2;border-radius:20px;padding:20px;display:flex;align-items:center;gap:16px">
+      <div style="width:62px;height:62px;border-radius:50%;background:#F3E9DB;display:flex;align-items:center;justify-content:center;font-family:'Instrument Serif',serif;font-size:24px;color:#C2571B;flex:none">AS</div>
+      <div style="display:flex;flex-direction:column;gap:3px;min-width:0;flex:1">
+        <div style="font-size:18px;font-weight:600;color:#1A1714">Arjun Sharma</div>
+        <div style="font-size:13.5px;color:#8A8377">arjun@example.com</div>
+        <div style="font-size:12.5px;color:#8A8377">Member since March 2026</div>
+      </div>
+      <a href="#1g" style="font-size:13.5px;font-weight:600;color:#C2571B;text-decoration:none;flex:none">Edit</a>
+    </div>
+    <!-- lifetime stats -->
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:12px">
+      <div style="background:#FFFFFF;border:1px solid #E4DED2;border-radius:16px;padding:13px 14px 11px;display:flex;flex-direction:column;gap:2px">
+        <div style="font-family:'Instrument Serif',serif;font-size:22px;color:#1A1714">8,412</div>
+        <div style="font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:#8A8377">Chants</div>
+      </div>
+      <div style="background:#FFFFFF;border:1px solid #E4DED2;border-radius:16px;padding:13px 14px 11px;display:flex;flex-direction:column;gap:2px">
+        <div style="font-family:'Instrument Serif',serif;font-size:22px;color:#1A1714">77</div>
+        <div style="font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:#8A8377">Malas</div>
+      </div>
+      <div style="background:#FFFFFF;border:1px solid #E4DED2;border-radius:16px;padding:13px 14px 11px;display:flex;flex-direction:column;gap:2px">
+        <div style="font-family:'Instrument Serif',serif;font-size:22px;color:#1A1714">12</div>
+        <div style="font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:#8A8377">Day streak</div>
+      </div>
+    </div>
+    <!-- settings -->
+    <div style="margin-top:18px;background:#FFFFFF;border:1px solid #E4DED2;border-radius:20px;overflow:hidden">
+      <a href="#1g" style="display:flex;align-items:center;gap:14px;padding:15px 18px;text-decoration:none;border-bottom:.5px solid #EDE8DC">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#1A1714" stroke-width="1.7"><circle cx="12" cy="8.2" r="3.6"></circle><path d="M4.5 20.4c1.3-3.6 4.2-5.4 7.5-5.4s6.2 1.8 7.5 5.4"></path></svg>
+        <span style="flex:1;font-size:15.5px;color:#1A1714">Edit profile</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#B7AF9F" stroke-width="2"><path d="m9 4 8 8-8 8"></path></svg>
+      </a>
+      <a href="#1h" style="display:flex;align-items:center;gap:14px;padding:15px 18px;text-decoration:none;border-bottom:.5px solid #EDE8DC">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#1A1714" stroke-width="1.7"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z"></path></svg>
+        <span style="flex:1;font-size:15.5px;color:#1A1714">Language</span>
+        <span style="font-size:14px;color:#8A8377">English</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#B7AF9F" stroke-width="2"><path d="m9 4 8 8-8 8"></path></svg>
+      </a>
+      <a href="#1h" style="display:flex;align-items:center;gap:14px;padding:15px 18px;text-decoration:none;border-bottom:.5px solid #EDE8DC">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#1A1714" stroke-width="1.7"><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4 7 17M17 7l1.4-1.4"></path><circle cx="12" cy="12" r="4"></circle></svg>
+        <span style="flex:1;font-size:15.5px;color:#1A1714">Chanting effects</span>
+        <span style="font-size:14px;color:#8A8377">Bell · Haptic</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#B7AF9F" stroke-width="2"><path d="m9 4 8 8-8 8"></path></svg>
+      </a>
+      <div style="display:flex;align-items:center;gap:14px;padding:15px 18px;border-bottom:.5px solid #EDE8DC">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#1A1714" stroke-width="1.7"><path d="M6 9a6 6 0 0 1 12 0c0 5 2 6 2 6H4s2-1 2-6"></path><path d="M10 19a2 2 0 0 0 4 0"></path></svg>
+        <span style="flex:1;font-size:15.5px;color:#1A1714">Daily reminder</span>
+        <div style="width:46px;height:28px;border-radius:99px;background:#3E7C4F;position:relative;flex:none"><div style="position:absolute;top:2px;right:2px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.2)"></div></div>
+      </div>
+      <div style="display:flex;align-items:center;gap:14px;padding:15px 18px">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#A8433B" stroke-width="1.7"><path d="M14 4h5v16h-5M10 8l-4 4 4 4M6 12h10"></path></svg>
+        <span style="flex:1;font-size:15.5px;color:#A8433B">Log out</span>
+      </div>
+    </div>
+    <div style="text-align:center;font-size:12px;color:#B7AF9F;margin-top:16px">chanting v1.0 · iOS &amp; Android</div>
+    <!-- bottom nav -->
+    <div style="position:absolute;left:0;right:0;bottom:0;height:82px;backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);background:rgba(247,244,238,.82);border-top:.5px solid rgba(26,23,20,.12);display:flex;align-items:flex-start;justify-content:space-around;padding:12px 34px 0;box-sizing:border-box">
+      <svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="#1A1714" stroke-width="1.7" stroke-linejoin="round"><path d="M3 10.2 12 3l9 7.2V21h-6v-6h-6v6H3Z"></path></svg>
+      <svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="#1A1714" stroke-width="1.7" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="m15.5 8.5-2 5-5 2 2-5Z"></path></svg>
+      <svg width="27" height="27" viewBox="0 0 24 24" fill="#1A1714" stroke="#1A1714" stroke-width="1.7"><circle cx="12" cy="8.2" r="3.6" stroke="none"></circle><path d="M4.5 20.4c1.3-3.6 4.2-5.4 7.5-5.4s6.2 1.8 7.5 5.4" fill="#1A1714" stroke="none"></path></svg>
+    </div>
+  </div>
+</x-import>
+</div>
+<div style="align-self:center;font-size:22px;color:rgba(0,0,0,.28);padding:0 2px">→</div>
+<!-- ══════════ 1g EDIT PROFILE ══════════ -->
+<div class="dv-opt" id="1g"><div class="dv-olabel"><a class="dv-oid" href="#1g">1g</a>Edit profile (3.2)</div>
+<x-import component-from-global-scope="IOSDevice" from="./ios-frame.jsx" hint-size="402px,874px">
+  <div data-screen-label="Edit profile" style="position:relative;height:100%;background:#F7F4EE;display:flex;flex-direction:column;padding:84px 28px 48px;box-sizing:border-box">
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:26px">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1A1714" stroke-width="2"><path d="M15 4 7 12l8 8"></path></svg>
+      <span style="font-size:15px;font-weight:600;color:#C2571B">Save</span>
+    </div>
+    <div style="font-family:'Instrument Serif',serif;font-size:36px;color:#1A1714">Edit profile</div>
+    <div style="display:flex;justify-content:center;margin-top:28px">
+      <div style="position:relative">
+        <div style="width:96px;height:96px;border-radius:50%;background:#F3E9DB;display:flex;align-items:center;justify-content:center;font-family:'Instrument Serif',serif;font-size:36px;color:#C2571B">AS</div>
+        <div style="position:absolute;bottom:-2px;right:-2px;width:32px;height:32px;border-radius:50%;background:#1A1714;border:3px solid #F7F4EE;display:flex;align-items:center;justify-content:center">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F7F4EE" stroke-width="1.8"><path d="M4 8h3l2-3h6l2 3h3v11H4Z"></path><circle cx="12" cy="13" r="3"></circle></svg>
+        </div>
+      </div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:12px;margin-top:30px">
+      <div style="display:flex;flex-direction:column;gap:6px">
+        <label style="font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#8A8377">Full name</label>
+        <div style="height:52px;border-radius:14px;background:#FFFFFF;border:1px solid #E4DED2;display:flex;align-items:center;padding:0 16px;font-size:16px;color:#1A1714">Arjun Sharma</div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:6px">
+        <label style="font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#8A8377">Email</label>
+        <div style="height:52px;border-radius:14px;background:#FFFFFF;border:1px solid #E4DED2;display:flex;align-items:center;padding:0 16px;font-size:16px;color:#1A1714">arjun@example.com</div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:6px">
+        <label style="font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#8A8377">Preferred mantra</label>
+        <div style="height:52px;border-radius:14px;background:#FFFFFF;border:1px solid #E4DED2;display:flex;align-items:center;justify-content:space-between;padding:0 16px;font-size:16px;color:#1A1714">Om Namah Shivaya
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#B7AF9F" stroke-width="2"><path d="m5 9 7 7 7-7"></path></svg>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:6px">
+        <label style="font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#8A8377">Daily target</label>
+        <div style="height:52px;border-radius:14px;background:#FFFFFF;border:1px solid #E4DED2;display:flex;align-items:center;justify-content:space-between;padding:0 16px;font-size:16px;color:#1A1714">108 chants · 1 mala
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#B7AF9F" stroke-width="2"><path d="m5 9 7 7 7-7"></path></svg>
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:auto;text-align:center;font-size:14px;color:#A8433B;font-weight:500">Change password</div>
+  </div>
+</x-import>
+</div>
+<div style="align-self:center;font-size:22px;color:rgba(0,0,0,.28);padding:0 2px">→</div>
+<!-- ══════════ 1h LANGUAGE & EFFECTS ══════════ -->
+<div class="dv-opt" id="1h"><div class="dv-olabel"><a class="dv-oid" href="#1h">1h</a>Language &amp; effects (3.3)</div>
+<x-import component-from-global-scope="IOSDevice" from="./ios-frame.jsx" hint-size="402px,874px">
+  <div data-screen-label="Language and effects" style="position:relative;height:100%;background:#F7F4EE;display:flex;flex-direction:column;padding:84px 28px 48px;box-sizing:border-box;overflow:hidden">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1A1714" stroke-width="2" style="margin-bottom:26px"><path d="M15 4 7 12l8 8"></path></svg>
+    <div style="font-family:'Instrument Serif',serif;font-size:36px;color:#1A1714">Preferences</div>
+    <div style="font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#8A8377;margin-top:28px">App language</div>
+    <div style="margin-top:10px;background:#FFFFFF;border:1px solid #E4DED2;border-radius:18px;overflow:hidden">
+      <div style="display:flex;align-items:center;gap:12px;padding:14px 18px;border-bottom:.5px solid #EDE8DC">
+        <span style="flex:1;font-size:15.5px;color:#1A1714">English</span>
+        <div style="width:22px;height:22px;border-radius:50%;background:#C2571B;display:flex;align-items:center;justify-content:center"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="m4 12.5 5.5 5.5L20 6.5"></path></svg></div>
+      </div>
+      <div style="display:flex;align-items:center;gap:12px;padding:14px 18px;border-bottom:.5px solid #EDE8DC">
+        <span style="flex:1;font-size:15.5px;color:#1A1714">हिन्दी <span style="color:#8A8377;font-size:13px">· Hindi</span></span>
+        <div style="width:22px;height:22px;border-radius:50%;border:1.5px solid #D8D1C2"></div>
+      </div>
+      <div style="display:flex;align-items:center;gap:12px;padding:14px 18px;border-bottom:.5px solid #EDE8DC">
+        <span style="flex:1;font-size:15.5px;color:#1A1714">संस्कृतम् <span style="color:#8A8377;font-size:13px">· Sanskrit</span></span>
+        <div style="width:22px;height:22px;border-radius:50%;border:1.5px solid #D8D1C2"></div>
+      </div>
+      <div style="display:flex;align-items:center;gap:12px;padding:14px 18px">
+        <span style="flex:1;font-size:15.5px;color:#1A1714">தமிழ் <span style="color:#8A8377;font-size:13px">· Tamil</span></span>
+        <div style="width:22px;height:22px;border-radius:50%;border:1.5px solid #D8D1C2"></div>
+      </div>
+    </div>
+    <div style="font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#8A8377;margin-top:26px">Chanting effects</div>
+    <div style="margin-top:10px;background:#FFFFFF;border:1px solid #E4DED2;border-radius:18px;overflow:hidden">
+      <div style="padding:14px 18px;border-bottom:.5px solid #EDE8DC;display:flex;flex-direction:column;gap:10px">
+        <div style="display:flex;align-items:center">
+          <span style="flex:1;font-size:15.5px;color:#1A1714">Background sound</span>
+        </div>
+        <div style="display:flex;gap:8px">
+          <div style="padding:7px 14px;border-radius:99px;background:#1A1714;color:#F7F4EE;font-size:13px;font-weight:500">Temple bell</div>
+          <div style="padding:7px 14px;border-radius:99px;background:#F7F4EE;border:1px solid #E4DED2;color:#6E6558;font-size:13px">Tanpura</div>
+          <div style="padding:7px 14px;border-radius:99px;background:#F7F4EE;border:1px solid #E4DED2;color:#6E6558;font-size:13px">Silence</div>
+        </div>
+      </div>
+      <div style="display:flex;align-items:center;gap:14px;padding:14px 18px;border-bottom:.5px solid #EDE8DC">
+        <span style="flex:1;font-size:15.5px;color:#1A1714">Haptic on each tap</span>
+        <div style="width:46px;height:28px;border-radius:99px;background:#3E7C4F;position:relative;flex:none"><div style="position:absolute;top:2px;right:2px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.2)"></div></div>
+      </div>
+      <div style="display:flex;align-items:center;gap:14px;padding:14px 18px">
+        <span style="flex:1;font-size:15.5px;color:#1A1714">Ripple animation on tap</span>
+        <div style="width:46px;height:28px;border-radius:99px;background:#3E7C4F;position:relative;flex:none"><div style="position:absolute;top:2px;right:2px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.2)"></div></div>
+      </div>
+    </div>
+    <div style="font-size:12.5px;color:#8A8377;line-height:1.5;margin-top:14px">Effects play only during a session. Sound respects the silent switch.</div>
+  </div>
+</x-import>
+</div>
+</div>
+<p class="dv-group">5 · Round 2 features — insights, audio guide, grace day, offline</p>
+<div class="dv-opts">
+
+<!-- ══════════ 5a WEEKLY INSIGHTS ══════════ -->
+<div class="dv-opt" id="5a"><div class="dv-olabel"><a class="dv-oid" href="#5a">5a</a>Weekly insights · from history</div>
+<x-import component-from-global-scope="IOSDevice" from="./ios-frame.jsx" hint-size="402px,874px">
+  <div data-screen-label="Weekly insights" style="position:relative;height:100%;background:#F7F4EE;display:flex;flex-direction:column;padding:84px 28px 40px;box-sizing:border-box;overflow:hidden">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1A1714" stroke-width="2" style="margin-bottom:24px"><path d="M15 4 7 12l8 8"></path></svg>
+    <div style="font-family:'Instrument Serif',serif;font-size:36px;color:#1A1714">This week</div>
+    <div style="font-size:13.5px;color:#8A8377;margin-top:2px">June 29 – July 5</div>
+    <!-- week chart -->
+    <div style="margin-top:20px;background:#FFFFFF;border:1px solid #E4DED2;border-radius:20px;padding:18px 18px 14px">
+      <div style="display:flex;align-items:baseline;justify-content:space-between">
+        <span style="font-family:'Instrument Serif',serif;font-size:26px;color:#1A1714">1,286 <span style="font-size:14px;font-family:'Albert Sans',sans-serif;color:#8A8377">chants</span></span>
+        <span style="font-size:12.5px;font-weight:600;color:#3E7C4F">↑ 18% vs last week</span>
+      </div>
+      <div style="display:flex;gap:10px;align-items:flex-end;height:96px;margin-top:16px">
+        <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px"><div style="width:100%;height:38px;border-radius:6px;background:#E8C9AC"></div><span style="font-size:11px;color:#8A8377">M</span></div>
+        <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px"><div style="width:100%;height:52px;border-radius:6px;background:#E8C9AC"></div><span style="font-size:11px;color:#8A8377">T</span></div>
+        <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px"><div style="width:100%;height:30px;border-radius:6px;background:#E8C9AC"></div><span style="font-size:11px;color:#8A8377">W</span></div>
+        <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px"><div style="width:100%;height:64px;border-radius:6px;background:#DE9A66"></div><span style="font-size:11px;color:#8A8377">T</span></div>
+        <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px"><div style="width:100%;height:80px;border-radius:6px;background:#C2571B"></div><span style="font-size:11px;font-weight:700;color:#1A1714">F</span></div>
+        <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px"><div style="width:100%;height:44px;border-radius:6px;background:#E8C9AC"></div><span style="font-size:11px;color:#8A8377">S</span></div>
+        <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px"><div style="width:100%;height:12px;border-radius:6px;background:#F3E9DB"></div><span style="font-size:11px;color:#8A8377">S</span></div>
+      </div>
+    </div>
+    <!-- insight cards -->
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px">
+      <div style="background:#FFFFFF;border:1px solid #E4DED2;border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:3px">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C2571B" stroke-width="1.8"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3.5 2"></path></svg>
+        <div style="font-family:'Instrument Serif',serif;font-size:20px;color:#1A1714;margin-top:5px">6 – 7 AM</div>
+        <div style="font-size:11.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:#8A8377">Best time of day</div>
+      </div>
+      <div style="background:#FFFFFF;border:1px solid #E4DED2;border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:3px">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C2571B" stroke-width="1.8"><path d="M4 18V8M10 18V4M16 18v-8M22 18H2"></path></svg>
+        <div style="font-family:'Instrument Serif',serif;font-size:20px;color:#1A1714;margin-top:5px">26 min</div>
+        <div style="font-size:11.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:#8A8377">Avg session</div>
+      </div>
+      <div style="background:#FFFFFF;border:1px solid #E4DED2;border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:3px">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C2571B" stroke-width="1.8"><rect x="9" y="3" width="6" height="11" rx="3"></rect><path d="M5 11a7 7 0 0 0 14 0"></path><path d="M12 18v3"></path></svg>
+        <div style="font-family:'Instrument Serif',serif;font-size:20px;color:#1A1714;margin-top:5px">Mornings</div>
+        <div style="font-size:11.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:#8A8377">Quietest sessions</div>
+      </div>
+      <div style="background:#FFFFFF;border:1px solid #E4DED2;border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:3px">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C2571B" stroke-width="1.8"><path d="M12 3c2 3.5 6 4.5 6 9a6 6 0 0 1-12 0c0-4.5 4-5.5 6-9Z"></path></svg>
+        <div style="font-family:'Instrument Serif',serif;font-size:20px;color:#1A1714;margin-top:5px">6 of 7</div>
+        <div style="font-size:11.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:#8A8377">Days practiced</div>
+      </div>
+    </div>
+    <div style="margin-top:14px;font-size:12.5px;color:#8A8377;line-height:1.5;display:flex;gap:8px;align-items:flex-start">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#C2571B" stroke-width="1.8" style="flex:none;margin-top:2px"><circle cx="12" cy="12" r="9"></circle><path d="M12 8v5M12 16.5v.5"></path></svg>
+      You chant most, and in the quietest surroundings, just after 6 AM. Friday was your strongest day.
+    </div>
+  </div>
+</x-import>
+</div>
+
+<div style="align-self:center;font-size:22px;color:rgba(0,0,0,.28);padding:0 2px">→</div>
+
+<!-- ══════════ 5b MANTRA AUDIO GUIDE ══════════ -->
+<div class="dv-opt" id="5b"><div class="dv-olabel"><a class="dv-oid" href="#5b">5b</a>Mantra audio guide · before session</div>
+<x-import component-from-global-scope="IOSDevice" from="./ios-frame.jsx" hint-size="402px,874px">
+  <div data-screen-label="Mantra audio guide" style="position:relative;height:100%;background:#F7F4EE;display:flex;flex-direction:column;padding:84px 28px 40px;box-sizing:border-box">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1A1714" stroke-width="2" style="margin-bottom:24px"><path d="M15 4 7 12l8 8"></path></svg>
+    <div style="font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#C2571B">Audio guide</div>
+    <div style="font-family:'Instrument Serif',serif;font-size:36px;color:#1A1714;margin-top:8px">Om Namah Shivaya</div>
+    <div style="margin-top:24px;background:#FFFFFF;border:1px solid #E4DED2;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:14px">
+      <div style="font-family:'Instrument Serif',serif;font-size:28px;color:#1A1714;text-align:center">ॐ नमः शिवाय</div>
+      <div style="font-size:15px;color:#6E6558;text-align:center;letter-spacing:.04em">om na·mah shi·vā·ya</div>
+      <div style="height:1px;background:#EDE8DC"></div>
+      <div style="font-size:13.5px;color:#8A8377;line-height:1.55;text-align:center">"I bow to Shiva" — a salutation to the inner self. Emphasis falls gently on the second syllable of each word.</div>
+    </div>
+    <!-- player -->
+    <div style="margin-top:14px;background:#1A1714;border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:16px">
+      <div style="display:flex;gap:3px;align-items:center;height:36px;justify-content:center">
+        <div style="width:3px;height:10px;border-radius:2px;background:#C2571B"></div><div style="width:3px;height:18px;border-radius:2px;background:#C2571B"></div><div style="width:3px;height:26px;border-radius:2px;background:#C2571B"></div><div style="width:3px;height:14px;border-radius:2px;background:#C2571B"></div><div style="width:3px;height:30px;border-radius:2px;background:#C2571B"></div><div style="width:3px;height:22px;border-radius:2px;background:#C2571B"></div><div style="width:3px;height:34px;border-radius:2px;background:#C98E5F"></div><div style="width:3px;height:16px;border-radius:2px;background:rgba(247,244,238,.25)"></div><div style="width:3px;height:24px;border-radius:2px;background:rgba(247,244,238,.25)"></div><div style="width:3px;height:12px;border-radius:2px;background:rgba(247,244,238,.25)"></div><div style="width:3px;height:28px;border-radius:2px;background:rgba(247,244,238,.25)"></div><div style="width:3px;height:18px;border-radius:2px;background:rgba(247,244,238,.25)"></div><div style="width:3px;height:22px;border-radius:2px;background:rgba(247,244,238,.25)"></div><div style="width:3px;height:10px;border-radius:2px;background:rgba(247,244,238,.25)"></div><div style="width:3px;height:26px;border-radius:2px;background:rgba(247,244,238,.25)"></div><div style="width:3px;height:14px;border-radius:2px;background:rgba(247,244,238,.25)"></div>
+      </div>
+      <div style="display:flex;align-items:center;justify-content:center;gap:28px">
+        <span style="font-size:12.5px;font-weight:600;color:rgba(247,244,238,.55)">0.75×</span>
+        <div style="width:60px;height:60px;border-radius:50%;background:#F7F4EE;display:flex;align-items:center;justify-content:center">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="#1A1714"><path d="M8 5v14l11-7Z"></path></svg>
+        </div>
+        <span style="font-size:12.5px;font-weight:600;color:#F7F4EE">1×</span>
+      </div>
+      <div style="display:flex;justify-content:space-between;font-size:11.5px;color:rgba(247,244,238,.45)"><span>0:04</span><span>Recited by a temple priest · loops</span><span>0:09</span></div>
+    </div>
+    <div style="margin-top:auto;height:54px;border-radius:16px;background:#1A1714;color:#F7F4EE;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:600">Start chanting</div>
+  </div>
+</x-import>
+</div>
+
+<div style="align-self:center;font-size:22px;color:rgba(0,0,0,.28);padding:0 2px">→</div>
+
+<!-- ══════════ 5c GRACE DAY ══════════ -->
+<div class="dv-opt" id="5c"><div class="dv-olabel"><a class="dv-oid" href="#5c">5c</a>Grace day · streak forgiveness</div>
+<x-import component-from-global-scope="IOSDevice" from="./ios-frame.jsx" hint-size="402px,874px">
+  <div data-screen-label="Grace day" style="position:relative;height:100%;background:#F7F4EE;box-sizing:border-box;overflow:hidden">
+    <!-- dimmed dashboard behind -->
+    <div style="position:absolute;inset:0;padding:76px 24px 0;box-sizing:border-box;filter:blur(1px);opacity:.4">
+      <div style="font-family:'Instrument Serif',serif;font-size:28px;color:#1A1714">Good morning, Arjun</div>
+      <div style="font-size:13.5px;color:#8A8377;margin-top:2px">Sunday, July 6</div>
+    </div>
+    <div style="position:absolute;inset:0;background:rgba(26,23,20,.32)"></div>
+    <!-- sheet -->
+    <div style="position:absolute;left:0;right:0;bottom:0;background:#F7F4EE;border-radius:28px 28px 0 0;padding:12px 28px 44px;box-sizing:border-box;box-shadow:0 -12px 40px rgba(26,23,20,.25);display:flex;flex-direction:column;align-items:center;text-align:center">
+      <div style="width:40px;height:5px;border-radius:99px;background:#D8D1C2;margin-bottom:24px"></div>
+      <div style="width:64px;height:64px;border-radius:50%;background:#EEF3EC;border:1px solid #CBDCC9;display:flex;align-items:center;justify-content:center">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#3E7C4F" stroke-width="1.8"><path d="M12 3c2 3.5 6 4.5 6 9a6 6 0 0 1-12 0c0-4.5 4-5.5 6-9Z"></path><path d="M12 21v-4"></path></svg>
+      </div>
+      <div style="font-family:'Instrument Serif',serif;font-size:28px;color:#1A1714;margin-top:18px;line-height:1.2">You missed yesterday —<br>your streak is safe</div>
+      <div style="font-size:14.5px;color:#8A8377;margin-top:10px;line-height:1.55;max-width:290px">Use a grace day and your 12-day streak continues. You earn one grace day for every 7 days practiced.</div>
+      <div style="margin-top:20px;display:flex;align-items:center;gap:10px;background:#FFFFFF;border:1px solid #E4DED2;border-radius:99px;padding:9px 18px">
+        <div style="display:flex;gap:5px">
+          <div style="width:10px;height:10px;border-radius:50%;background:#3E7C4F"></div>
+          <div style="width:10px;height:10px;border-radius:50%;background:#3E7C4F"></div>
+          <div style="width:10px;height:10px;border-radius:50%;border:1.5px solid #D8D1C2;box-sizing:border-box"></div>
+        </div>
+        <span style="font-size:13px;font-weight:600;color:#1A1714">2 grace days left</span>
+      </div>
+      <div style="margin-top:26px;width:100%;display:flex;flex-direction:column;gap:10px">
+        <div style="height:54px;border-radius:16px;background:#1A1714;color:#F7F4EE;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:600">Use a grace day</div>
+        <div style="height:54px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:600;color:#8A8377">Let the streak reset</div>
+      </div>
+    </div>
+  </div>
+</x-import>
+</div>
+
+<div style="align-self:center;font-size:22px;color:rgba(0,0,0,.28);padding:0 2px">→</div>
+
+<!-- ══════════ 5d OFFLINE & SYNC ══════════ -->
+<div class="dv-opt" id="5d"><div class="dv-olabel"><a class="dv-oid" href="#5d">5d</a>Offline &amp; sync state · dashboard</div>
+<x-import component-from-global-scope="IOSDevice" from="./ios-frame.jsx" hint-size="402px,874px">
+  <div data-screen-label="Offline dashboard" style="position:relative;height:100%;background:#F7F4EE;display:flex;flex-direction:column;padding:70px 24px 0;box-sizing:border-box;overflow:hidden">
+    <!-- offline banner -->
+    <div style="display:flex;align-items:center;justify-content:center;gap:8px;background:#1A1714;border-radius:99px;padding:8px 16px;align-self:center">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#C98E5F" stroke-width="1.8"><path d="M1.5 4.5 22 21M5 9.5A13 13 0 0 1 8.5 7.4M2 7a16.5 16.5 0 0 1 4-2.7M12 13.5a5.5 5.5 0 0 1 3.5 1.2M8.5 14.7a5.5 5.5 0 0 1 1.6-.9"></path><circle cx="12" cy="18.5" r="1.4" fill="#C98E5F" stroke="none"></circle></svg>
+      <span style="font-size:12.5px;font-weight:600;color:#F7F4EE">You're offline — chanting still counts</span>
+    </div>
+    <div style="display:flex;align-items:baseline;justify-content:space-between;margin-top:18px">
+      <div style="font-family:'Instrument Serif',serif;font-size:28px;color:#1A1714">Good morning, Arjun</div>
+    </div>
+    <div style="font-size:13.5px;color:#8A8377;margin-top:2px">Saturday, July 5</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:18px">
+      <div style="background:#FFFFFF;border:1px solid #E4DED2;border-radius:16px;padding:14px 14px 12px;display:flex;flex-direction:column;gap:2px">
+        <div style="font-family:'Instrument Serif',serif;font-size:26px;color:#1A1714">96</div>
+        <div style="font-size:11.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:#8A8377">Today</div>
+      </div>
+      <div style="background:#FFFFFF;border:1px solid #E4DED2;border-radius:16px;padding:14px 14px 12px;display:flex;flex-direction:column;gap:2px">
+        <div style="font-family:'Instrument Serif',serif;font-size:26px;color:#1A1714">13<span style="font-size:16px;color:#C2571B"> days</span></div>
+        <div style="font-size:11.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:#8A8377">Streak</div>
+      </div>
+      <div style="background:#FFFFFF;border:1px solid #E4DED2;border-radius:16px;padding:14px 14px 12px;display:flex;flex-direction:column;gap:2px">
+        <div style="font-family:'Instrument Serif',serif;font-size:26px;color:#1A1714">8,704</div>
+        <div style="font-size:11.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:#8A8377">All time</div>
+      </div>
+    </div>
+    <!-- sync pending card -->
+    <div style="margin-top:14px;background:#FFF;border:1px solid #E4DED2;border-radius:16px;padding:13px 16px;display:flex;align-items:center;gap:12px">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C2571B" stroke-width="1.8"><path d="M20 12a8 8 0 1 1-2.3-5.6M20 3v4h-4"></path></svg>
+      <div style="flex:1;display:flex;flex-direction:column;gap:1px">
+        <span style="font-size:14px;font-weight:600;color:#1A1714">2 sessions waiting to sync</span>
+        <span style="font-size:12.5px;color:#8A8377">Saved on this phone · syncs when you're back online</span>
+      </div>
+    </div>
+    <!-- chant button, unchanged behavior -->
+    <div style="display:flex;flex-direction:column;align-items:center;gap:4px;margin-top:24px">
+      <div style="font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#C2571B">Today · 96 of 108</div>
+    </div>
+    <div style="display:flex;justify-content:center;margin-top:14px">
+      <div style="width:246px;height:246px;border-radius:50%;background:#FFFFFF;border:1px solid #E4DED2;box-shadow:0 20px 44px rgba(26,23,20,.10), inset 0 0 0 10px #F7F4EE, inset 0 0 0 11px #EDE5D6;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;position:relative">
+        <div style="position:absolute;inset:20px;border-radius:50%;border:1.5px dashed #E8C9AC"></div>
+        <div style="font-family:'Instrument Serif',serif;font-size:15px;color:#C2571B">ॐ</div>
+        <div style="font-family:'Instrument Serif',serif;font-size:25px;color:#1A1714;text-align:center;line-height:1.2;max-width:175px">Om Namah Shivaya</div>
+        <div style="display:flex;align-items:center;gap:6px;margin-top:6px;padding:8px 18px;border-radius:99px;background:#1A1714"><span style="font-size:13px;font-weight:600;color:#F7F4EE">Continue chanting</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#F7F4EE" stroke-width="2.4"><path d="m9 4 8 8-8 8"></path></svg></div>
+      </div>
+    </div>
+    <div style="margin-top:18px;font-size:12.5px;color:#8A8377;text-align:center;line-height:1.5;padding:0 12px">Counting, streaks and grace days work fully offline.<br>Only backup and multi-device sync need internet.</div>
+    <!-- bottom nav -->
+    <div style="position:absolute;left:0;right:0;bottom:0;height:82px;backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);background:rgba(247,244,238,.82);border-top:.5px solid rgba(26,23,20,.12);display:flex;align-items:flex-start;justify-content:space-around;padding:12px 34px 0;box-sizing:border-box">
+      <svg width="27" height="27" viewBox="0 0 24 24" fill="#1A1714" stroke="#1A1714" stroke-width="1.4" stroke-linejoin="round"><path d="M3 10.2 12 3l9 7.2V21h-6v-6h-6v6H3Z"></path></svg>
+      <svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="#1A1714" stroke-width="1.7" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="m15.5 8.5-2 5-5 2 2-5Z"></path></svg>
+      <svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="#1A1714" stroke-width="1.7"><circle cx="12" cy="8.2" r="3.6"></circle><path d="M4.5 20.4c1.3-3.6 4.2-5.4 7.5-5.4s6.2 1.8 7.5 5.4"></path></svg>
+    </div>
+  </div>
+</x-import>
+</div>
+</div>
+<p class="dv-group">6 · Review-driven features — focus mode, mala complete, edit &amp; log</p>
+<div class="dv-opts">
+
+<!-- ══════════ 6a FOCUS MODE ══════════ -->
+<div class="dv-opt" id="6a"><div class="dv-olabel"><a class="dv-oid" href="#6a">6a</a>Focus mode · eyes-closed counting</div>
+<x-import component-from-global-scope="IOSDevice" from="./ios-frame.jsx" dark="{{ true }}" hint-size="402px,874px">
+  <div data-screen-label="Focus mode" style="position:relative;height:100%;background:#0F0D0B;display:flex;flex-direction:column;align-items:center;padding:84px 28px 48px;box-sizing:border-box;overflow:hidden">
+    <div style="display:flex;align-items:center;justify-content:space-between;width:100%">
+      <span style="font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:rgba(247,244,238,.35)">Focus mode</span>
+      <span style="font-size:13px;font-weight:600;color:rgba(247,244,238,.45)">Exit</span>
+    </div>
+    <div style="position:absolute;top:46%;left:50%;transform:translate(-50%,-50%);width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,rgba(194,87,27,.14) 0%,rgba(194,87,27,0) 65%)"></div>
+    <div style="margin-top:150px;display:flex;flex-direction:column;align-items:center;gap:14px;position:relative">
+      <div style="font-family:'Instrument Serif',serif;font-size:20px;color:rgba(201,142,95,.8)">ॐ</div>
+      <div style="font-family:'Instrument Serif',serif;font-size:112px;line-height:1;color:#F7F4EE">89</div>
+      <div style="font-size:13px;color:rgba(247,244,238,.4)">of 108 · mala 2</div>
+      <!-- bead progress dots -->
+      <div style="display:flex;gap:5px;margin-top:10px">
+        <div style="width:7px;height:7px;border-radius:50%;background:#C2571B"></div><div style="width:7px;height:7px;border-radius:50%;background:#C2571B"></div><div style="width:7px;height:7px;border-radius:50%;background:#C2571B"></div><div style="width:7px;height:7px;border-radius:50%;background:#C2571B"></div><div style="width:7px;height:7px;border-radius:50%;background:#C2571B"></div><div style="width:7px;height:7px;border-radius:50%;background:#C2571B"></div><div style="width:7px;height:7px;border-radius:50%;background:#C2571B"></div><div style="width:7px;height:7px;border-radius:50%;background:rgba(247,244,238,.15)"></div><div style="width:7px;height:7px;border-radius:50%;background:rgba(247,244,238,.15)"></div>
+      </div>
+    </div>
+    <div style="margin-top:auto;display:flex;flex-direction:column;align-items:center;gap:14px;position:relative">
+      <div style="font-size:14px;color:rgba(247,244,238,.55);text-align:center;line-height:1.6">Tap anywhere on the screen to count.<br>Volume buttons work too — chant with your eyes closed.</div>
+      <div style="display:flex;align-items:center;gap:8px;background:rgba(247,244,238,.08);border:.5px solid rgba(247,244,238,.1);border-radius:99px;padding:8px 16px">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="rgba(247,244,238,.6)" stroke-width="1.8"><path d="M12 3v18M8 7H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h3M16 7h3a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1h-3" opacity="0"></path><rect x="8" y="2.5" width="8" height="19" rx="4"></rect><path d="M12 6.5v3"></path></svg>
+        <span style="font-size:12.5px;font-weight:600;color:rgba(247,244,238,.6)">Screen dims after 10s · haptic on every tap</span>
+      </div>
+    </div>
+  </div>
+</x-import>
+</div>
+
+<div style="align-self:center;font-size:22px;color:rgba(0,0,0,.28);padding:0 2px">→</div>
+
+<!-- ══════════ 6b MALA COMPLETE ══════════ -->
+<div class="dv-opt" id="6b"><div class="dv-olabel"><a class="dv-oid" href="#6b">6b</a>Mala complete · overlay + undo</div>
+<x-import component-from-global-scope="IOSDevice" from="./ios-frame.jsx" hint-size="402px,874px">
+  <div data-screen-label="Mala complete" style="position:relative;height:100%;background:#F7F4EE;display:flex;flex-direction:column;padding:84px 28px 40px;box-sizing:border-box;overflow:hidden">
+    <div style="display:flex;align-items:center;justify-content:space-between">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1A1714" stroke-width="2"><path d="M15 4 7 12l8 8"></path></svg>
+      <span style="font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#8A8377">Session · 22:47</span>
+      <span style="font-size:14px;font-weight:600;color:#A8433B">End</span>
+    </div>
+    <div style="display:flex;flex-direction:column;align-items:center;gap:8px;margin-top:46px">
+      <div style="font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#C2571B">Mala 2 of 3</div>
+      <div style="font-family:'Instrument Serif',serif;font-size:64px;line-height:1;color:#1A1714">108<span style="font-size:26px;color:#8A8377"> / 108</span></div>
+      <div style="width:180px;height:5px;border-radius:99px;background:#E4DED2;overflow:hidden"><div style="width:100%;height:100%;border-radius:99px;background:#C2571B"></div></div>
+    </div>
+    <div style="display:flex;justify-content:center;margin-top:36px;opacity:.35;filter:blur(1px)">
+      <div style="width:280px;height:280px;border-radius:50%;background:#1A1714;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;position:relative">
+        <div style="font-family:'Instrument Serif',serif;font-size:17px;color:#C98E5F">ॐ</div>
+        <div style="font-family:'Instrument Serif',serif;font-size:29px;color:#F7F4EE;text-align:center;line-height:1.2;max-width:200px">Om Namah Shivaya</div>
+      </div>
+    </div>
+    <!-- undo pill (always available during session) -->
+    <div style="position:absolute;top:150px;right:28px;display:flex;align-items:center;gap:6px;background:#FFFFFF;border:1px solid #E4DED2;border-radius:99px;padding:8px 14px;box-shadow:0 4px 12px rgba(26,23,20,.08)">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#1A1714" stroke-width="2"><path d="M9 14 4 9l5-5"></path><path d="M4 9h10a6 6 0 0 1 0 12h-3"></path></svg>
+      <span style="font-size:13px;font-weight:600;color:#1A1714">−1</span>
+    </div>
+    <!-- mala complete overlay -->
+    <div style="position:absolute;left:0;right:0;bottom:0;background:#F7F4EE;border-radius:28px 28px 0 0;padding:12px 28px 44px;box-sizing:border-box;box-shadow:0 -12px 40px rgba(26,23,20,.28);display:flex;flex-direction:column;align-items:center;text-align:center">
+      <div style="width:40px;height:5px;border-radius:99px;background:#D8D1C2;margin-bottom:22px"></div>
+      <div style="width:72px;height:72px;border-radius:50%;background:#1A1714;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 8px #F3E9DB, 0 12px 28px rgba(26,23,20,.2)">
+        <span style="font-family:'Instrument Serif',serif;font-size:30px;color:#C98E5F">108</span>
+      </div>
+      <div style="font-family:'Instrument Serif',serif;font-size:28px;color:#1A1714;margin-top:18px">Mala complete</div>
+      <div style="font-size:14.5px;color:#8A8377;margin-top:8px;line-height:1.5;max-width:280px">A soft bell and a long haptic mark the moment — no need to look at the screen.</div>
+      <div style="margin-top:24px;width:100%;display:flex;flex-direction:column;gap:10px">
+        <div style="height:54px;border-radius:16px;background:#1A1714;color:#F7F4EE;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:600">Begin mala 3</div>
+        <div style="height:54px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:600;color:#8A8377">Finish session</div>
+      </div>
+    </div>
+  </div>
+</x-import>
+</div>
+
+<div style="align-self:center;font-size:22px;color:rgba(0,0,0,.28);padding:0 2px">→</div>
+
+<!-- ══════════ 6c EDIT / LOG SESSION ══════════ -->
+<div class="dv-opt" id="6c"><div class="dv-olabel"><a class="dv-oid" href="#6c">6c</a>Edit or log a session manually</div>
+<x-import component-from-global-scope="IOSDevice" from="./ios-frame.jsx" hint-size="402px,874px">
+  <div data-screen-label="Edit log session" style="position:relative;height:100%;background:#F7F4EE;box-sizing:border-box;overflow:hidden">
+    <!-- dimmed history behind -->
+    <div style="position:absolute;inset:0;padding:84px 28px 0;box-sizing:border-box;filter:blur(1px);opacity:.4">
+      <div style="font-family:'Instrument Serif',serif;font-size:36px;color:#1A1714">History</div>
+      <div style="font-size:13.5px;color:#8A8377;margin-top:2px">July 2026</div>
+    </div>
+    <div style="position:absolute;inset:0;background:rgba(26,23,20,.32)"></div>
+    <!-- sheet -->
+    <div style="position:absolute;left:0;right:0;bottom:0;background:#F7F4EE;border-radius:28px 28px 0 0;padding:12px 28px 44px;box-sizing:border-box;box-shadow:0 -12px 40px rgba(26,23,20,.25)">
+      <div style="width:40px;height:5px;border-radius:99px;background:#D8D1C2;margin:0 auto 18px"></div>
+      <div style="display:flex;align-items:center;justify-content:space-between">
+        <div style="font-family:'Instrument Serif',serif;font-size:26px;color:#1A1714">Edit session</div>
+        <span style="font-size:15px;font-weight:600;color:#C2571B">Save</span>
+      </div>
+      <div style="font-size:13px;color:#8A8377;margin-top:4px">Friday, July 4 · 6:12 AM</div>
+      <div style="display:flex;flex-direction:column;gap:12px;margin-top:20px">
+        <div style="display:flex;flex-direction:column;gap:6px">
+          <label style="font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#8A8377">Mantra</label>
+          <div style="height:52px;border-radius:14px;background:#FFFFFF;border:2px solid #1A1714;display:flex;align-items:center;justify-content:space-between;padding:0 15px;font-size:16px;color:#1A1714">Gayatri Mantra
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#B7AF9F" stroke-width="2"><path d="m5 9 7 7 7-7"></path></svg>
+          </div>
+          <div style="font-size:12.5px;color:#C2571B">Changed from Om Namah Shivaya</div>
+        </div>
+        <div style="display:flex;gap:12px">
+          <div style="flex:1;display:flex;flex-direction:column;gap:6px">
+            <label style="font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#8A8377">Count</label>
+            <div style="height:52px;border-radius:14px;background:#FFFFFF;border:1px solid #E4DED2;display:flex;align-items:center;justify-content:space-between;padding:0 8px 0 16px;font-size:16px;color:#1A1714">108
+              <div style="display:flex;gap:4px">
+                <div style="width:36px;height:36px;border-radius:10px;background:#F3E9DB;display:flex;align-items:center;justify-content:center;font-size:18px;color:#6E6558">−</div>
+                <div style="width:36px;height:36px;border-radius:10px;background:#F3E9DB;display:flex;align-items:center;justify-content:center;font-size:18px;color:#6E6558">+</div>
+              </div>
+            </div>
+          </div>
+          <div style="flex:1;display:flex;flex-direction:column;gap:6px">
+            <label style="font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#8A8377">Time</label>
+            <div style="height:52px;border-radius:14px;background:#FFFFFF;border:1px solid #E4DED2;display:flex;align-items:center;justify-content:space-between;padding:0 16px;font-size:16px;color:#1A1714">6:12 AM
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#B7AF9F" stroke-width="2"><path d="m5 9 7 7 7-7"></path></svg>
+            </div>
+          </div>
+        </div>
+        <div style="font-size:12.5px;color:#8A8377;line-height:1.5;display:flex;gap:8px;align-items:flex-start">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#C2571B" stroke-width="1.8" style="flex:none;margin-top:2px"><circle cx="12" cy="12" r="9"></circle><path d="M12 8v5M12 16.5v.5"></path></svg>
+          Edits update your totals and streak. Chanted on a physical mala? Use "Log a session" from History to add it here.
+        </div>
+        <div style="height:1px;background:#EDE8DC;margin-top:4px"></div>
+        <div style="display:flex;align-items:center;justify-content:center;gap:8px;padding:6px 0">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#A8433B" stroke-width="1.8"><path d="M4 7h16M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M6.5 7l1 13h9l1-13"></path></svg>
+          <span style="font-size:14.5px;font-weight:600;color:#A8433B">Delete this session</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</x-import>
+</div>
+</div>
+<p class="dv-next" style="margin:-18px 0 30px"><a class="dv-oid" href="#6a">6a</a> toggles from <a class="dv-oid" href="#2a">2a</a> via a moon icon · <a class="dv-oid" href="#6b">6b</a> fires at 108 with bell + long haptic; −1 undo floats through every session · <a class="dv-oid" href="#6c">6c</a> opens from any row in <a class="dv-oid" href="#4e">4e</a>, plus a "Log a session" action for physical-mala counts</p>
+
+<p class="dv-next"><a class="dv-oid" href="#5a">5a</a> opens from <a class="dv-oid" href="#4e">4e</a> history · <a class="dv-oid" href="#5b">5b</a> sits before <a class="dv-oid" href="#2a">2a</a> via a listen icon · <a class="dv-oid" href="#5c">5c</a> shows on the dashboard after a missed day · <a class="dv-oid" href="#5d">5d</a> is <a class="dv-oid" href="#1d">1d</a> without internet</p>
+</section>
+
+</x-dc>
+</body>
+</html>

@@ -9,21 +9,33 @@
 /* Begin PBXBuildFile section */
 		0C80B921A6F3F58F76C31292 /* libPods-ChantingApp.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DCACB8F33CDC322A6C60F78 /* libPods-ChantingApp.a */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		371786322E9342A9AFE79175 /* AlbertSans-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D32543558AAB45BCB1EEFCAB /* AlbertSans-SemiBold.ttf */; };
+		655EF94E6CB14753868981E2 /* AlbertSans-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0F5B5EF9D8514F838C02622E /* AlbertSans-Medium.ttf */; };
+		6628D8E645A04EFC86A498A8 /* AlbertSans-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3B75C6BD57D94741A0E4EBF6 /* AlbertSans-Regular.ttf */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
+		76DABD702966425E8A8C225A /* InstrumentSerif-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0A3B96610B78486F86B3CCC8 /* InstrumentSerif-Regular.ttf */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
 		99BBBBD199ED2244C4F6929E /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
+		A5353AA8C6DC4EE4A10B0929 /* InstrumentSerif-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = EC81012849C24A50A65D9DF4 /* InstrumentSerif-Italic.ttf */; };
+		CFA59A8DD66C445D8FC59FD8 /* AlbertSans-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D4E755EE1C62433DBB2ED883 /* AlbertSans-Bold.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		0A3B96610B78486F86B3CCC8 /* InstrumentSerif-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "InstrumentSerif-Regular.ttf"; path = "../assets/fonts/InstrumentSerif-Regular.ttf"; sourceTree = "<group>"; };
+		0F5B5EF9D8514F838C02622E /* AlbertSans-Medium.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "AlbertSans-Medium.ttf"; path = "../assets/fonts/AlbertSans-Medium.ttf"; sourceTree = "<group>"; };
 		13B07F961A680F5B00A75B9A /* ChantingApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ChantingApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = ChantingApp/Images.xcassets; sourceTree = "<group>"; };
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = ChantingApp/Info.plist; sourceTree = "<group>"; };
 		13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = ChantingApp/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		3B4392A12AC88292D35C810B /* Pods-ChantingApp.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ChantingApp.debug.xcconfig"; path = "Target Support Files/Pods-ChantingApp/Pods-ChantingApp.debug.xcconfig"; sourceTree = "<group>"; };
+		3B75C6BD57D94741A0E4EBF6 /* AlbertSans-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "AlbertSans-Regular.ttf"; path = "../assets/fonts/AlbertSans-Regular.ttf"; sourceTree = "<group>"; };
 		5709B34CF0A7D63546082F79 /* Pods-ChantingApp.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ChantingApp.release.xcconfig"; path = "Target Support Files/Pods-ChantingApp/Pods-ChantingApp.release.xcconfig"; sourceTree = "<group>"; };
 		5DCACB8F33CDC322A6C60F78 /* libPods-ChantingApp.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-ChantingApp.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = ChantingApp/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = ChantingApp/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		D32543558AAB45BCB1EEFCAB /* AlbertSans-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "AlbertSans-SemiBold.ttf"; path = "../assets/fonts/AlbertSans-SemiBold.ttf"; sourceTree = "<group>"; };
+		D4E755EE1C62433DBB2ED883 /* AlbertSans-Bold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "AlbertSans-Bold.ttf"; path = "../assets/fonts/AlbertSans-Bold.ttf"; sourceTree = "<group>"; };
+		EC81012849C24A50A65D9DF4 /* InstrumentSerif-Italic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "InstrumentSerif-Italic.ttf"; path = "../assets/fonts/InstrumentSerif-Italic.ttf"; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
@@ -51,6 +63,20 @@
 			name = ChantingApp;
 			sourceTree = "<group>";
 		};
+		15DCB772BBE74EFFB2FB3A4F /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				EC81012849C24A50A65D9DF4 /* InstrumentSerif-Italic.ttf */,
+				3B75C6BD57D94741A0E4EBF6 /* AlbertSans-Regular.ttf */,
+				D4E755EE1C62433DBB2ED883 /* AlbertSans-Bold.ttf */,
+				0A3B96610B78486F86B3CCC8 /* InstrumentSerif-Regular.ttf */,
+				D32543558AAB45BCB1EEFCAB /* AlbertSans-SemiBold.ttf */,
+				0F5B5EF9D8514F838C02622E /* AlbertSans-Medium.ttf */,
+			);
+			name = Resources;
+			path = "";
+			sourceTree = "<group>";
+		};
 		2D16E6871FA4F8E400B85C8A /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
@@ -75,6 +101,7 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				15DCB772BBE74EFFB2FB3A4F /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -161,6 +188,12 @@
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
 				99BBBBD199ED2244C4F6929E /* PrivacyInfo.xcprivacy in Resources */,
+				A5353AA8C6DC4EE4A10B0929 /* InstrumentSerif-Italic.ttf in Resources */,
+				6628D8E645A04EFC86A498A8 /* AlbertSans-Regular.ttf in Resources */,
+				CFA59A8DD66C445D8FC59FD8 /* AlbertSans-Bold.ttf in Resources */,
+				76DABD702966425E8A8C225A /* InstrumentSerif-Regular.ttf in Resources */,
+				371786322E9342A9AFE79175 /* AlbertSans-SemiBold.ttf in Resources */,
+				655EF94E6CB14753868981E2 /* AlbertSans-Medium.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

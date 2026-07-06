@@ -1,0 +1,29 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "assets/fonts/AlbertSans-Bold.ttf",
+      "sha1": "c1a9a5e8ecd81f8930093369ce6bdbcf1cc4be3e"
+    },
+    {
+      "path": "assets/fonts/AlbertSans-Medium.ttf",
+      "sha1": "7c35ebd4903dcaec6d03f3ec3f8ce1dc6a7d45f3"
+    },
+    {
+      "path": "assets/fonts/AlbertSans-Regular.ttf",
+      "sha1": "092402d0276292c4583f91c375e2b3bf848af314"
+    },
+    {
+      "path": "assets/fonts/AlbertSans-SemiBold.ttf",
+      "sha1": "11a291b3129d81eae7f15a3b75983bf3c4eecff2"
+    },
+    {
+      "path": "assets/fonts/InstrumentSerif-Italic.ttf",
+      "sha1": "6a980d9ffa846adad7b914611cb5cee671801234"
+    },
+    {
+      "path": "assets/fonts/InstrumentSerif-Regular.ttf",
+      "sha1": "fe75114374ebbe22fe4f53525071000004d0d836"
+    }
+  ]
+}
